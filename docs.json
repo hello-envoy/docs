@@ -102,6 +102,7 @@
             "group": "Account & Settings",
             "pages": [
               "help-center/account/account-settings",
+              "help-center/account/writing-style",
               "help-center/account/manage-connected-email",
               "help-center/account/sign-in",
               "help-center/account/appearance-and-theme",
