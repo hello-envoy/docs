@@ -30,6 +30,8 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Captured from production** on the three-tab planner: the public homepage, registration, dashboard, project wizard, **Today**, **Ask Envoy**, **Project**, **Contacts** → **All**, **Inbox** drafts, attachments, **Account**, **Connected Email Accounts**, the account menu, and the phone tab row. Use a demo wedding. The script replaces names, email addresses, phone numbers, and street addresses before it writes a file.
 
+**Needs recapture for SCRUM-415.** `getting-started/project-wizard` and `projects/project-wizard` still show the old two-step **Essentials** form. Recapture both as the single-screen **New project** form after this reaches Prod. Use a sample project only. No real customer data.
+
 **Not recaptured.** These files are unchanged. `dashboard-empty` is not on a page. `consent-preferences` and `vendor-pending` are still on their pages:
 
 | Files | Why |
@@ -52,7 +54,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `search-results-badges.png` | `search-results-badges-dark.png` | `/` | Results with Onboarded/Unverified badges |
 | `registration-form.png` | `registration-form-dark.png` | `/register` | Create account + mailbox checkbox |
 | `consent-preferences.png` | `consent-preferences-dark.png` | `/onboarding/consent` | Choose your data preferences |
-| `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | New project **Essentials** |
+| `project-wizard.png` | `project-wizard-dark.png` | first project after registration | Recapture: single-screen **New project** form (no Cancel or close control; Description and Location prefilled when possible; **N contacts selected** in the footer if contacts were chosen). Currently the old **Essentials** step. |
 | `journey-overview.svg` | — | — | Unused placeholder |
 
 ## projects/
@@ -61,7 +63,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 |------|------|------|-------|
 | `dashboard-empty.png` | `dashboard-empty-dark.png` | `/dashboard` | No projects yet. Not recaptured. Not used on a page. |
 | `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | Recent projects. Dark capture includes the white Envoy logo. |
-| `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | New project **Essentials** |
+| `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Deadline**, **People** optional, **Cancel**, **Create project**). Currently the old **Essentials** step. |
 | `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today** |
 | `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding |
 | `project-details.png` | `project-details-dark.png` | `/projects/:uuid` | **Project** with **Edit project details** |
