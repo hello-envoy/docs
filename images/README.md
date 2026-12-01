@@ -32,9 +32,9 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Needs recapture for SCRUM-415.** `getting-started/project-wizard` and `projects/project-wizard` still show the old two-step **Essentials** form. Recapture both as the single-screen **New project** form after this reaches Prod. Use a sample project only. No real customer data.
 
-**Captured for SCRUM-428.** `projects/edit-project.png` and `projects/edit-project-dark.png` show the **Edit project** window from production after [PM #192](https://github.com/hello-envoy/envoy-project-management/pull/192), cropped to the window, with sample values only. `projects/project-details.png` is the **Project** tab with **Edit project details**, not the window.
+**Captured for SCRUM-428.** `projects/edit-project.png` and `projects/edit-project-dark.png` show the **Edit project** window from production after [PM #192](https://github.com/hello-envoy/envoy-project-management/pull/192), cropped to the window, with sample values only. The **Project** tab screenshot was recaptured for SCRUM-363; see below.
 
-**Needs capture for SCRUM-363.** After [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196) deploys to Prod, capture light and dark screenshots of the **Budget** summary, the **Set Up** wizard, and the ledger for `help-center/projects/track-your-budget.mdx`. Recapture `projects/project-details.png` and `projects/project-details-dark.png` to show **Budget** on the **Project** tab. Use a sample project only. No real customer data.
+**Captured for SCRUM-363.** `projects/budget-setup.png`, `projects/budget-summary.png`, `projects/budget-ledger.png`, and a recapture of `projects/project-details.png` (with dark siblings) show **Budget** from production after [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196). Sample demo data only. Cropped to exclude the browser chrome, sidebar, and personal info.
 
 **Not recaptured.** These files are unchanged. `dashboard-empty` is not on a page. `consent-preferences` and `vendor-pending` are still on their pages:
 
@@ -70,7 +70,10 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Deadline**, **People** optional, **Cancel**, **Create project**). Currently the old **Essentials** step. |
 | `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today** |
 | `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding |
-| `project-details.png` | `project-details-dark.png` | `/projects/:uuid` | **Project** with **Edit project details** |
+| `project-details.png` | `project-details-dark.png` | `/projects/:uuid` | **Project** with the wedding name, date, **Edit project details**, and **Budget**. Recaptured for SCRUM-363. Sample demo data. Cropped to exclude the sidebar and personal info. |
+| `budget-setup.png` | `budget-setup-dark.png` | `/projects/:uuid` **Budget** | Set Up / Configure sheet, cropped to the dialog. Sample demo data. |
+| `budget-summary.png` | `budget-summary-dark.png` | `/projects/:uuid` **Budget** | Summary cards, Sankey graph, and Deposits and payments. Cropped to exclude the sidebar and personal info. |
+| `budget-ledger.png` | `budget-ledger-dark.png` | `/projects/:uuid` **Budget** ledger | Ledger table and totals. Cropped to exclude the sidebar and personal info. |
 | `contacts-all.png` | `contacts-all-dark.png` | `/projects/:uuid` | **Contacts**, then **All** |
 | `mobile-ask-envoy.png` | `mobile-ask-envoy-dark.png` | `/projects/:uuid` | **Ask Envoy** filling a phone screen |
 | `mobile-tabs.png` | `mobile-tabs-dark.png` | `/projects/:uuid` | Phone row after **Contacts**: **Inbox**, **Compare**, and **All**, with **Today** and **Project** beside them |
