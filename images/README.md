@@ -34,7 +34,7 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Captured for SCRUM-428.** `projects/edit-project.png` and `projects/edit-project-dark.png` show the **Edit project** window from production after [PM #192](https://github.com/hello-envoy/envoy-project-management/pull/192), cropped to the window, with sample values only. `projects/project-details.png` is the **Project** tab with **Edit project details**, not the window.
 
-**Needs capture for SCRUM-363.** After [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196) deploys to Prod, capture light and dark screenshots of the **Budget** summary, the **Set Up** wizard, and the ledger for `help-center/projects/track-your-budget.mdx`. Recapture `projects/project-details.png` and `projects/project-details-dark.png` to show the **This week**, **Timeline**, **Budget**, and **Insights** subtabs. Use a sample project only. No real customer data.
+**Needs capture for SCRUM-363.** After [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196) deploys to Prod, capture light and dark screenshots of the **Budget** summary, the **Set Up** wizard, and the ledger for `help-center/projects/track-your-budget.mdx`. Recapture `projects/project-details.png` and `projects/project-details-dark.png` to show **Budget** on the **Project** tab. Use a sample project only. No real customer data.
 
 **Not recaptured.** These files are unchanged. `dashboard-empty` is not on a page. `consent-preferences` and `vendor-pending` are still on their pages:
 
