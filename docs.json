@@ -67,6 +67,15 @@
             ]
           },
           {
+            "group": "Budget",
+            "pages": [
+              "help-center/budget/set-up-a-budget",
+              "help-center/budget/budget-summary-and-charts",
+              "help-center/budget/deposits-and-payments",
+              "help-center/budget/ledger-and-budget-sheet"
+            ]
+          },
+          {
             "group": "Contacts",
             "pages": [
               "help-center/contacts/contacts-overview",
