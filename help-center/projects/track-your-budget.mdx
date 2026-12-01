@@ -1,6 +1,6 @@
 ---
 title: "Track your budget"
-sidebarTitle: "Track your budget"
+sidebarTitle: "Track Your Budget"
 description: "Open Budget under Project to set up contributions and budget categories, then track spending, deposits, and payments in the ledger and budget sheet."
 icon: "wallet"
 ---
@@ -9,9 +9,11 @@ icon: "wallet"
 
 Set up a budget for a wedding, then track contributions, budget categories, deposits, and payments.
 
+Envoy tracks your numbers only. It does not move money, charge cards, or email anyone.
+
 ## Open Budget
 
-1. Open a wedding from **Dashboard**, or from **Weddings** on the left.
+1. Open your wedding from **Dashboard**, or from **Weddings** on the left.
 2. Click **Project**, then **Budget**.
 
 Until you add budget categories, **Budget** shows the project's **Total budget**. That total comes from the **Budget** field in **Edit project**. If you have not set one, it shows **Not set**.
@@ -19,8 +21,6 @@ Until you add budget categories, **Budget** shows the project's **Total budget**
 Click **Set Up** to create the budget.
 
 {/* TODO(SCRUM-363): Capture light/dark screenshots of the Budget summary after PM #196 deploys to Prod */}
-
-On a phone, **Add Item**, **Configure**, and **Manage** are in **Budget actions**.
 
 ## Set up the budget
 
@@ -30,20 +30,20 @@ On a phone, **Add Item**, **Configure**, and **Manage** are in **Budget actions*
 
 The first step is titled **Create your budget**. Add who is contributing, then a **Budget Category** for each part of the wedding.
 
-1. Under **Contributions**, enter a **Contributor**, such as the couple or parents, and an **Amount**. Click **Add a contribution** to add another row. You can leave contributions blank and use the project's total budget instead.
-2. Enter a **Budget Category**, such as the venue, and an **Amount**. Click the icon to choose an icon and color. Drag a row to change its order. Add another **Budget Category** if you need one. Add at least one.
+1. Under **Contributions**, enter a **Contributor**, such as the couple, parents, etc., and an **Amount**. Click **Add a contribution** to add another row. You can leave contributions blank and use the project's total budget instead.
+2. Enter a **Budget Category**, such as the venue, catering, etc., and an **Amount**. Click the icon to choose an icon and color. Drag a row to change its order. Add another **Budget Category** if you need one. Add at least one.
 3. Check **Left to budget** at the bottom. It compares your budget categories with your contributions, or with the project's **Total budget** when you have not added contributions.
 4. Click **Next**.
 
 ### Add ledger items
 
-The second step is titled **Add ledger items**. Add deposits, payments, and other money going out, planned or paid. You can add more later.
+The second step is titled **Add ledger items**. Add deposits, payments, and other money going out, planned or paid, to your ledger: a running list of deposits and payments. You can add more items later, and you can attach a service provider, who paid, and a note later.
 
-1. Enter **What it is for**, such as a venue deposit.
+1. Enter **What it is for**, such as a venue deposit, etc.
 2. Choose a **Type**, such as **Deposit**, **Payment**, **Retainer**, **Fee or tax**, **Gratuity**, or **Refund**.
 3. Optional: Choose a **Budget Category**.
 4. Enter an **Amount**.
-5. Choose a **Due Date**. If the wedding has a deadline, you can pick a shortcut such as **6 mo before** or **Project date**.
+5. Choose a **Due Date**. If you set a **Deadline** (the wedding date) in **Edit project**, you can pick a shortcut such as **6 mo before** or **Project date**.
 6. Optional: Check **Paid** if it is already paid.
 7. Click **Add another item** if you want to add more, then click **Finish**.
 
@@ -55,19 +55,21 @@ To change this later, click **Configure**. The first step is then titled **Confi
 
 After setup, the summary shows **Budgeted**, minus **Spent**, minus **Planned**, equals **Remaining**.
 
-- **Spent** is already paid to service providers.
+- **Spent** is already paid.
 - **Planned** is in the ledger, but not paid yet.
 - **Remaining** is not spent or planned yet.
 
-Click **Budgeted** to open the budget sheet. Click the graph button to show or hide a graph of where the money goes. Switch between **Sankey** and **Donut**. On **Sankey**, the title is **Where does the money go?** On **Donut**, each **Budget Category** shows how much is committed versus budgeted. Click a part of the graph to open those items in the ledger. Click the share button to save the graph as an image.
+Click **Budgeted** to open the budget sheet. Click the graph button to show or hide a graph of where the money goes. Switch between **Sankey** and **Donut**. On **Sankey**, the title is **Where does the money go?** On **Donut**, each **Budget Category** shows how much is spent and planned (committed) versus budgeted. Click a part of the graph to open those items in the ledger. Click the share button to save the graph as an image.
 
 ### Deposits and payments
 
-Under **Deposits and payments**, each item shows its date, name, type, the service provider when one is set, amount, and whether it is **Planned**, **Due**, or **Paid**. An item becomes **Due** once its due date arrives.
+Under **Deposits and payments**, each item shows its date, name, type, the service provider when one is set, amount, and whether it is **Planned**, **Due**, or **Paid**. An item becomes **Due** once its due date arrives. **Due** items still count under **Planned** in the summary until you mark them **Paid**.
 
 Click an item to edit it. Click the circle next to it to **Mark Paid** or **Make Unpaid**.
 
 Click **Add Item** to add another ledger item from the summary.
+
+On a phone, **Add Item**, **Configure**, and **Manage** are in **Budget actions**.
 
 ## Manage the ledger and budget sheet
 
@@ -82,7 +84,7 @@ Click **Manage** to work in a table view. Click **Summary** to return to the ove
 - Filter and sort by a column, then click **Clear filters** to show everything again
 - Click **Add ledger item** at the bottom
 
-The totals at the bottom are **Contributions**, **Spent**, **Planned**, and **Left of contributions**. Those totals always include all items, even when filters are on.
+The totals at the bottom are **Contributions**, **Spent**, **Planned**, and **Left of contributions**. **Left of contributions** is what's left of the money coming in after **Spent** and **Planned**. It is separate from **Remaining** and **Left to budget**. Those totals always include all items, even when filters are on.
 
 {/* TODO(SCRUM-363): Capture light/dark screenshots of the ledger after PM #196 deploys to Prod */}
 
@@ -90,23 +92,21 @@ The totals at the bottom are **Contributions**, **Spent**, **Planned**, and **Le
 
 **Add ledger item** and **Edit ledger item** use the same form.
 
-1. Choose a **Type**. **Contribution** is money coming in. Every other type is money going out, or a refund of it.
+1. Choose a **Type**. **Contribution** is money coming in. Every other type is money going out, or a refund of it. For a **Refund**, enter a positive **Amount**. Once it is **Paid**, Envoy subtracts that amount from **Spent**. A refund that is not paid yet does not count toward **Planned**.
 2. Enter an **Amount**.
 3. For a contribution, enter the **Contributor**. For any other type, enter **What it is for**.
 4. For money going out, optionally choose a **Budget Category**. Planned items count toward **Planned** in that category, and paid items toward **Spent**.
 5. Optional: Check **Paid**. You can also set a **Paid date**. The date field shows **Today** until you pick one.
-6. Choose a **Due Date**.
+6. Choose a **Due Date**. If you set a **Deadline** (the wedding date) in **Edit project**, you can pick a shortcut such as **6 mo before** or **Project date**.
 7. Optional: Choose a **Vendor** from the service providers already on this wedding, or leave **None**.
-8. Optional: Click **More** to add a **Note**, or to choose **Who paid**. Click **Add person** if you need to add someone new, enter their **Name**, and click **Add**.
+8. Optional: Click **More** to add a **Note**, or to choose **Who paid**, such as the couple, a parent, etc. **Who paid** is a label on the item. It does not change a **Contributor** amount. Click **Add person** if you need to add someone new, enter their **Name**, and click **Add**.
 9. Click **Add ledger item**, or **Save** if you are editing. Click **Cancel** to close without saving.
-
-Envoy records money. It does not send any, or email anyone.
 
 ### Budget sheet
 
 In **Manage**, click **Budget** to edit budget categories. Each row has an icon, a **Budget Category** name, and a **Budgeted** amount. **Spent**, **Planned**, and **Remaining** are calculated from the ledger and are not editable.
 
-Add a **Budget Category** if you need one. Enter a name, such as the venue, a **Budgeted** amount, and optionally an icon and color, then save it.
+Add a **Budget Category** if you need one. Enter a name, such as the venue, catering, etc., a **Budgeted** amount, and optionally an icon and color, then save it.
 
 **Total budgeted** is the sum of the budget categories, with how much is left to budget or over.
 
@@ -114,11 +114,13 @@ Spending with no **Budget Category** still appears in the sheet.
 
 ### Export
 
-Click **Export** to download a spreadsheet of the **Ledger** or the **Budget** sheet, depending on which view is open.
+Click **Export** to download a CSV file of the **Ledger** or the **Budget** sheet, depending on which view is open.
 
 ## The project's total budget
 
-The **Budget** field in **Edit project** is the project's total. **Budget** under **Project** uses that total until you add contributions. Changing the **Budget** or **Deadline** in **Edit project** updates this view. The deadline also supplies the due date shortcuts.
+The **Budget** field in **Edit project** is the project's total. Until you add contributions, **Budget** under **Project** uses that total for left-to-budget math. Once you add contributions, that math uses the contributions instead.
+
+If you set a **Deadline** (the wedding date) in **Edit project**, you can pick a due date shortcut such as **6 mo before** or **Project date**. Changing the **Budget** or **Deadline** in **Edit project** updates this view.
 
 To set or change the total, see [Edit or delete a project](/help-center/projects/edit-or-delete-a-project). You can also ask Envoy to save a total. See [Update project details](/help-center/ask-envoy/update-project-details).
 
