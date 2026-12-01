@@ -62,7 +62,17 @@
               "help-center/projects/create-a-project",
               "help-center/projects/today",
               "help-center/projects/project-tab",
+              "help-center/projects/track-your-budget",
               "help-center/projects/edit-or-delete-a-project"
+            ]
+          },
+          {
+            "group": "Budget",
+            "pages": [
+              "help-center/budget/set-up-a-budget",
+              "help-center/budget/budget-summary-and-charts",
+              "help-center/budget/deposits-and-payments",
+              "help-center/budget/ledger-and-budget-sheet"
             ]
           },
           {
