@@ -21,7 +21,7 @@ You can enter the same optional **Type** and **Website** when you click **+ New 
 
 ## Import contacts from a file
 
-Upload a file to add several contacts at once. Each contact needs a name and an email address. Phone and website are optional. Import them once, then attach them to a later project with **+ Attach existing**.
+Upload a CSV file to add several contacts at once. Each contact needs a name and an email address. Phone and website are optional. Import them once, then attach them to a later project with **+ Attach existing**.
 
 ### From Contact book
 
@@ -43,8 +43,9 @@ Envoy opens a panel titled **Import contacts from a file**.
 
 ### Choose a file
 
-1. Upload a `.csv` or `.xlsx` file by dropping it on the panel, or browse for one. The file must be 5 MB or smaller.
-2. Click **Download a CSV template** if you want the expected columns.
+1. Optional: Click **Download a CSV template** to see the columns Envoy expects.
+2. If your list is in Excel or Google Sheets, save or download the sheet as a CSV file.
+3. Drop your CSV file on the panel, or browse for one. The file can be up to 10 MB and have up to 2,000 contacts.
 
 The template columns are **Vendor Name**, **Email**, **Phone**, and **Website**. **Vendor Name** is the name of the contact. The template includes one example row. Envoy never imports that example row.
 
@@ -53,24 +54,28 @@ The template columns are **Vendor Name**, **Email**, **Phone**, and **Website**.
 
 ### Review the contacts
 
-The panel shows **Found N contacts in**, followed by the file name. Envoy includes only the first 500 contacts. When the file has more, the panel notes that you should split the file and import the rest separately.
+While Envoy reads your file, the panel shows how many contacts it has checked. Then the panel shows **Found N contacts in**, followed by the file name. When a file has more than 2,000 contacts, Envoy shows the first 2,000 and the panel notes that you should split the file and import the rest separately.
 
 <img noZoom className="block dark:hidden" src="/images/projects/import-contacts-review.png" alt="Review contacts found in a file" />
 <img noZoom className="hidden dark:block" src="/images/projects/import-contacts-review-dark.png" alt="Review contacts found in a file" />
 
 1. Edit **Name** or **Email** on a row that needs a change. Phone and website are shown under the name and email.
 2. Check the contacts you want to import. Click **Select all** to check the rows you can import.
-3. Click **Import N contacts**. On a project, the button reads **Import N contacts to project**.
+3. Click **Import N contacts**. On a project, the button reads **Import N contacts to project**. The button shows how far along the import is. Stay on the page until it finishes.
 
 Envoy calls out a row when:
 
 - The name or email is missing
 - The email address is not valid
+- The website is not a valid web address, such as example.com
+- The name, phone number, or website is too long
 - The email is the example from the template
 - The same email appears more than once in the file
 - The contact is already in **Contacts**
 
-A missing name, a missing email, or an invalid email stays importable after you fix it, or you can leave that row unchecked. The template example cannot be selected and is not imported. A duplicate email in the file starts unchecked. A contact already in **Contacts** cannot be selected again on this page, and on a project Envoy adds that contact to the project instead.
+Fix a name or email right on the row, or leave a flagged row unchecked. For a website or phone number, fix it in your file, or leave the row unchecked. Envoy asks you to fix or uncheck flagged rows before it imports. See [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
+
+The template example cannot be selected and is not imported. A duplicate email in the file starts unchecked. A contact already in **Contacts** cannot be selected again on this page, and on a project Envoy adds that contact to the project instead.
 
 When a contact matches a verified Envoy listing with the same email or the same name, Envoy offers a choice that begins with "Use the verified listing". When that listing applies, the contact can show **Onboarded to Envoy**. See [Contact badges explained](/help-center/contacts/contact-badges-explained).
 
@@ -86,14 +91,7 @@ After the import, Envoy summarizes what happened:
 
 Click **Import another file** to bring in another file, or click **Done** to close the panel.
 
-<Note>
-  If the file cannot be imported, Envoy shows one of these messages:
-
-  - **Contact files must be 5 MB or smaller.**
-  - **We could not read this file. Please try again.**
-  - A message that begins with **No contacts were found** when Envoy finds no contacts in the file
-  - **This file does not look like a CSV. Export it as CSV (UTF-8) and try again.**
-</Note>
+If a file does not upload, a row is flagged, or an import stops partway, see [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
 
 ## Edit a contact
 
