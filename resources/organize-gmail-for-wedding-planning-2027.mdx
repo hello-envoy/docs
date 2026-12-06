@@ -5,7 +5,7 @@ description: "Set up Gmail for wedding planning: one label per wedding, filters 
 icon: "envelope"
 ---
 
-When you plan several weddings, one inbox holds couples, service providers, and everyone in between. You can keep it under control with four habits: a label for each wedding, filters that apply the labels, marking threads unread so they stay in view, and a flag for threads that still need action.
+When you plan several weddings, one inbox holds couples, service providers, and everyone in between. You can keep it under control with four habits: a label for each wedding, filters that apply the labels, marking threads unread so they stay in view, and a flag for threads that still need action. This article is for Gmail. If you use Outlook, categories and Focused Inbox can do a similar job, and Envoy also connects to Microsoft inboxes.
 
 This guide walks through each one using Gmail's own features, then adds search and archive tips.
 
@@ -40,7 +40,7 @@ Build the filter on email addresses, not on subject lines. Google notes that whe
 4. Select **Create filter**.
 5. Choose **Apply the label**, pick the wedding's label, and select **Create filter**.
 
-Make a second filter for each service provider on the wedding, using the **To** field for mail you send to them and the **From** field for what comes back. You can also start from a message: select it, choose **More**, then **Filter messages like these**.
+For the couple, a **From** filter is reliable. Be careful with service providers you reuse across weddings: a **From** filter on their address will also label their mail for every other client. For those, include both the address and something unique to this wedding (the date or the couple's names in the subject), or apply the wedding label by hand. One filter per wedding that lists the couple's addresses is enough to start. You can also start from a message: select it, choose **More**, then **Filter messages like these**.
 
 To label mail that is already in your inbox, search with the same address criteria, check the boxes next to the results, and choose the label above the list.
 
@@ -110,7 +110,7 @@ Gmail search covers archived mail too, so you can archive freely and still find 
 | `in:archive` | Mail you archived |
 | `after:2027/01/01 before:2027/02/01` | Mail from one month |
 | `older_than:1y` | Mail older than a year |
-| `label:friends` | Mail under one label (replace `friends` with your label's name) |
+| `label:"2027-06-12 Rivera-Chen"` | Mail under that wedding's label |
 
 You can combine them. For example, `from:florist@example.com has:attachment` finds every attachment from one florist.
 
