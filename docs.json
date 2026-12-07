@@ -68,6 +68,16 @@
             ]
           },
           {
+            "group": "Tasks & Milestones",
+            "pages": [
+              "help-center/tasks/add-and-edit-tasks",
+              "help-center/tasks/milestones-and-colors",
+              "help-center/tasks/this-week",
+              "help-center/tasks/timeline",
+              "help-center/tasks/tasks-on-today"
+            ]
+          },
+          {
             "group": "Budget",
             "pages": [
               "help-center/budget/set-up-a-budget",

@@ -90,6 +90,26 @@ A file can be up to 10 MB and have up to 2,000 contacts. When a file has more th
 1. Split your list into smaller files.
 2. Import one file, then click **Import another file** and upload the next one.
 
+### The file is empty or the wrong type
+
+You may see "The selected file is empty," "Upload a .csv file," or "Contact files must be 10 MB or smaller."
+
+1. Open the file and check that it has contacts in it.
+2. Make sure the file name ends in **.csv**.
+3. If the file is over 10 MB, split it into smaller files.
+
+### Envoy found fewer contacts than I expected
+
+Envoy skips blank rows and any row that has neither a name nor an email. It also reads only the first 2,000 contacts in a file.
+
+1. Check that each contact is on its own row, with a name and an email address.
+2. Put headings such as **Name** and **Email** in the first row, so Envoy picks the right columns.
+3. If your list has more than 2,000 contacts, split it and import the files one at a time.
+
+### A contact says "Duplicate email in this file" or "Already in contacts"
+
+A duplicate email in the file starts unchecked, so the same contact isn't added twice. A contact already in **Contacts** can't be selected again. On a project, Envoy adds that contact to the project instead. No action is needed.
+
 ### Envoy can't read my file
 
 You may see "We could not read this file," "This file does not look like a CSV," or a message that begins "No contacts were found."
@@ -111,6 +131,16 @@ Envoy flags a row it cannot import as it is, and shows the reason under the cont
 | The website isn't a valid web address | Fix the website in your file, such as example.com, and upload it again. Or uncheck the row to import the contact without it. |
 | The phone number or website is too long | Fix the cell in your file and upload it again, or uncheck the row. Phone numbers can be up to 40 characters, and websites up to 500. |
 | Replace the template example email | Use a real email address in place of the template's example. Envoy never imports the example row. |
+
+### I can't import: "Select at least one contact" or "Fix or deselect the highlighted rows"
+
+Envoy imports only contacts that are checked and have no problems.
+
+1. Check at least one contact.
+2. Fix each highlighted row, or uncheck it.
+3. Click **Import N contacts** again.
+
+If you see "We could not check these contacts," check your internet connection and try again.
 
 ### The import stopped partway
 
