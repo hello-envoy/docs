@@ -75,7 +75,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `budget-summary.png` | `budget-summary-dark.png` | `/projects/:uuid` **Budget** | Summary bar and Sankey graph showing **Over budget** of $1,000. Light and dark cropped to the same area (no tab row). Dark captured for SCRUM-380. |
 | `budget-donut.png` | `budget-donut-dark.png` | `/projects/:uuid` **Budget** | Donut chart with Venue at $13,000 / $12,000, $1,000 over. Cropped to the chart card. |
 | `budget-payments.png` | `budget-payments-dark.png` | `/projects/:uuid` **Budget** | Full unclipped **Deposits and payments** timeline, including the rounded bottom edge. |
-| `budget-ledger.png` | `budget-ledger-dark.png` | `/projects/:uuid` **Budget** ledger | Ledger table and totals. Cropped to exclude the sidebar, personal info, and clock tooltip. |
+| `budget-ledger.png` | `budget-ledger-dark.png` | `/projects/:uuid` **Budget** ledger | Ledger table and totals. Cropped to exclude the sidebar, personal info, and clock tooltip. Needs a recapture for SCRUM-436: the columns now read **Budget**, **Paid by**, and **Paid to** (initials circles), the sheet is roomier, and totals have (i) icons. |
 | `contacts-all.png` | `contacts-all-dark.png` | `/projects/:uuid` | **Contacts**, then **All**. Needs a recapture for SCRUM-378: the list and the contact card side by side, with the **Add** button. |
 | `mobile-ask-envoy.png` | `mobile-ask-envoy-dark.png` | `/projects/:uuid` | **Ask Envoy** filling a phone screen |
 | `mobile-tabs.png` | `mobile-tabs-dark.png` | `/projects/:uuid` | Phone row after **Contacts**: **Inbox**, **Compare**, and **All**, with **Today** and **Project** beside them |
