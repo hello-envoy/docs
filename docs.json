@@ -91,8 +91,12 @@
             "pages": [
               "help-center/contacts/contacts-overview",
               "help-center/contacts/find-contacts",
-              "help-center/contacts/add-or-upload-contacts",
+              "help-center/contacts/add-contacts",
+              "help-center/contacts/add-a-contact-manually",
+              "help-center/contacts/import-contacts-from-a-csv-file",
+              "help-center/contacts/import-contacts-from-email",
               "help-center/contacts/attach-contacts-to-projects",
+              "help-center/contacts/edit-or-delete-a-contact",
               "help-center/contacts/contact-badges-explained"
             ]
           },
@@ -232,6 +236,10 @@
     {
       "source": "/help-center/contacts/find-and-add-contacts",
       "destination": "/help-center/contacts/find-contacts"
+    },
+    {
+      "source": "/help-center/contacts/add-or-upload-contacts",
+      "destination": "/help-center/contacts/add-contacts"
     },
     {
       "source": "/resources/the-knot-vs-envoy",
