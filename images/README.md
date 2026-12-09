@@ -76,13 +76,13 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `budget-donut.png` | `budget-donut-dark.png` | `/projects/:uuid` **Budget** | Donut chart with Venue at $13,000 / $12,000, $1,000 over. Cropped to the chart card. |
 | `budget-payments.png` | `budget-payments-dark.png` | `/projects/:uuid` **Budget** | Full unclipped **Deposits and payments** timeline, including the rounded bottom edge. |
 | `budget-ledger.png` | `budget-ledger-dark.png` | `/projects/:uuid` **Budget** ledger | Ledger table and totals. Cropped to exclude the sidebar, personal info, and clock tooltip. |
-| `contacts-all.png` | `contacts-all-dark.png` | `/projects/:uuid` | **Contacts**, then **All** |
+| `contacts-all.png` | `contacts-all-dark.png` | `/projects/:uuid` | **Contacts**, then **All**. Needs a recapture for SCRUM-378: the list and the contact card side by side, with the **Add** button. |
 | `mobile-ask-envoy.png` | `mobile-ask-envoy-dark.png` | `/projects/:uuid` | **Ask Envoy** filling a phone screen |
 | `mobile-tabs.png` | `mobile-tabs-dark.png` | `/projects/:uuid` | Phone row after **Contacts**: **Inbox**, **Compare**, and **All**, with **Today** and **Project** beside them |
-| `contacts-page.png` | `contacts-page-dark.png` | `/contacts` | Contacts directory. **Import from file** sits next to **Find additional contacts** and **Edit**. |
-| `import-contacts-upload.png` | `import-contacts-upload-dark.png` | `/contacts` and **All** | Crop of **Import contacts from a file** before a file is chosen. Still used. |
-| `import-contacts-review.png` | `import-contacts-review-dark.png` | same panel | Production capture of the review step after a `.csv` file. **Found 2 contacts in** the file, then **Import 2 contacts**. |
-| `project-contacts-toolbar.png` | `project-contacts-toolbar-dark.png` | `/projects/:uuid` **All** | Crop after **Edit** (**Done** is showing). Still used. The row action is **Detach**. |
+| `contacts-page.png` | `contacts-page-dark.png` | `/contacts` | **Contact book** with the list, **Search contacts**, the sort and filter button, **Add**, and the selected contact's card. Needs a recapture for SCRUM-378. |
+| `import-contacts-upload.png` | `import-contacts-upload-dark.png` | `/contacts` and **All** | Crop of the **Import contacts** window before a file is chosen. Needs a recapture for SCRUM-378 (the window title changed). |
+| `import-contacts-review.png` | `import-contacts-review-dark.png` | same panel | Review step after a `.csv` file. **Found 2 contacts in** the file, each row with a **Vendor type**, then **Import 2 contacts**. Needs a recapture for SCRUM-378. |
+| `project-contacts-toolbar.png` | `project-contacts-toolbar-dark.png` | `/projects/:uuid` **All** | Crop of the **Add** menu open on **All**, listing **From contact book**, **Find Vendors**, **Import from email**, **Import**, and **Add manually**. Needs a recapture for SCRUM-378. |
 
 ## outreach/
 

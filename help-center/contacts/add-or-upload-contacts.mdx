@@ -1,27 +1,33 @@
 ---
 title: "Add or upload contacts"
 sidebarTitle: "Add Or Upload Contacts"
-description: "Add a contact yourself, or upload a file to import contacts into your directory."
+description: "Add a contact yourself, upload a CSV file to import several at once, and edit a contact's details, including its vendor type."
 icon: "user-plus"
 ---
 
 ## What you'll accomplish
 
-Add or upload contacts. Enter one contact yourself, or upload a file to import several at once. To search for contacts, see [Find contacts](/help-center/contacts/find-contacts).
+Add contacts to your contact book. Enter one contact yourself, or upload a file to import several at once. You can also change a contact's details later. To search for contacts, see [Find contacts](/help-center/contacts/find-contacts).
+
+## Open the Add menu
+
+On **Contact book**, select **Add**. On a wedding, open **Contacts**, then **All**, and select **Add**. On a phone, **Add** sits beside the search box.
+
+The menu lists the ways to add contacts: **Find Vendors**, **Import from email**, **Import**, and **Add manually**. A wedding's menu also has **From contact book**. Each choice opens a window.
 
 ## Add a contact manually
 
-1. On **Contacts**, click **+ New contact**.
+1. Select **Add**, then **Add manually**.
 2. Enter the contact's **Name** and **Email**.
-3. Optionally enter a **Type**. Enter any label you want, such as *Florist* or *Photographer*. Envoy groups the contact under that type. Leave **Type** blank to place the contact under **Other** when groups are shown.
-4. Optionally enter a **Website**, such as `example.com`. The website shows as a link on the contact row and in search results.
-5. Click **Add Contact**.
+3. Optional: Choose a **Vendor type** from the list, such as *Florist* or *Photographer*. Select **Add your own…** to type a different one. Envoy groups the contact under that type. Leave it blank to place the contact under **Other**.
+4. Optional: Enter a **Phone**, a **Website** such as `example.com`, and an address (**Street address**, **City**, **State**, and **ZIP**).
+5. Click **Add contact**. On a wedding, the button reads **Add to project**, and the contact is added to your contact book and to the wedding.
 
-You can enter the same optional **Type** and **Website** when you click **+ New contact** on a wedding's **All** list.
+The new contact opens on its card.
 
 ## Import contacts from a file
 
-Upload a CSV file to add several contacts at once. Each contact needs a name and an email address. Phone and website are optional. Import them once, then attach them to a later project with **+ Attach existing**.
+Upload a CSV file to add several contacts at once. Each contact needs a name and an email address. Phone, website, and type are optional. Import them once, then add them to a later project with **From contact book**.
 
 ### File requirements
 
@@ -29,66 +35,57 @@ Check these before you upload:
 
 - **File type:** CSV (.csv) only. Excel and Word files can't be uploaded directly.
 - **Size:** Up to 10 MB, and up to 2,000 contacts per file.
-- **Required:** Each contact needs a name and an email address. Phone and website are optional.
-- **Column headings:** Put headings in the first row, such as **Name** (or **Vendor Name**, **Business Name**, **Company**), **Email**, **Phone**, and **Website**. Without headings, Envoy tries to work out which column is which.
+- **Required:** Each contact needs a name and an email address. Phone, website, and type are optional.
+- **Column headings:** Put headings in the first row, such as **Name** (or **Vendor Name**, **Business Name**, **Company**), **Email**, **Phone**, **Website**, and **Type** (or **Vendor Type**, **Category**, **Service**). Without headings, Envoy tries to work out which column is which, and you can choose each contact's type while you review.
 - **Separators:** Commas, semicolons, and tabs all work. Blank rows are skipped, and so are rows with no name and no email.
-- **Length:** A name can be up to 200 characters, a phone number up to 40, and a website up to 500.
+- **Length:** A name can be up to 200 characters, a phone number up to 40, a website up to 500, and a type up to 120.
 - **Website:** Use a web address like example.com.
 - **Characters:** Save as **CSV UTF-8** so names with accents or special characters look right.
 
-### From Contact book
+### Start an import
 
-1. Click **Contact book**.
-2. Click **Import from file**, next to **🔍 Find additional contacts** and **Edit**.
+1. Select **Add**, then **Import**. On a wedding, open **Contacts**, then **All**, and select **Add**, then **Import**.
 
-### From a wedding
+<img noZoom className="block dark:hidden" src="/images/projects/project-contacts-toolbar.png" alt="The Add menu on a wedding's Contacts, All view, with the Import option" />
+<img noZoom className="hidden dark:block" src="/images/projects/project-contacts-toolbar-dark.png" alt="The Add menu on a wedding's Contacts, All view, with the Import option" />
 
-**Import from file** stays hidden until you click **Edit**.
-
-1. Open the wedding and click **Contacts**, then **All**.
-2. Click **Edit**. The button switches to **Done**.
-3. Click **Import from file**.
-
-<img noZoom className="block dark:hidden" src="/images/projects/project-contacts-toolbar.png" alt="Project Contacts section with Import from file" />
-<img noZoom className="hidden dark:block" src="/images/projects/project-contacts-toolbar-dark.png" alt="Project Contacts section with Import from file" />
-
-Envoy opens a panel titled **Import contacts from a file**.
+Envoy opens a window titled **Import contacts**.
 
 ### Choose a file
 
 1. Optional: Click **Download a CSV template** to see the columns Envoy expects.
 2. If your list is in Excel or Google Sheets, save or download the sheet as a CSV file.
-3. Drop your CSV file on the panel, or browse for one. The file can be up to 10 MB and have up to 2,000 contacts.
+3. Drop your CSV file on the window, or browse for one.
 
-The template columns are **Vendor Name**, **Email**, **Phone**, and **Website**. **Vendor Name** is the name of the contact. The template includes one example row. Envoy never imports that example row.
+The template columns are **Name**, **Email**, **Phone**, **Website**, and **Type**. The template includes one example row. Envoy never imports that example row.
 
-<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-upload.png" alt="Import contacts from a file" />
-<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-upload-dark.png" alt="Import contacts from a file" />
+<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-upload.png" alt="Import contacts window before a file is chosen" />
+<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-upload-dark.png" alt="Import contacts window before a file is chosen" />
 
 ### Review the contacts
 
-While Envoy reads your file, the panel shows how many contacts it has checked. Then the panel shows **Found N contacts in**, followed by the file name. When a file has more than 2,000 contacts, Envoy shows the first 2,000 and the panel notes that you should split the file and import the rest separately.
+While Envoy reads your file, the window shows how many contacts it has checked. Then it shows **Found N contacts in**, followed by the file name. When a file has more than 2,000 contacts, Envoy shows the first 2,000 and tells you to split the file and import the rest separately.
 
-<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-review.png" alt="Review contacts found in a file" />
-<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-review-dark.png" alt="Review contacts found in a file" />
+<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-review.png" alt="Review contacts found in a file, each with a name, email, and vendor type" />
+<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-review-dark.png" alt="Review contacts found in a file, each with a name, email, and vendor type" />
 
-1. Edit **Name** or **Email** on a row that needs a change. Phone and website are shown under the name and email.
+1. Edit **Name**, **Email**, or **Vendor type** on a row that needs a change. Phone and website are shown under the name and email.
 2. Check the contacts you want to import. Click **Select all** to check the rows you can import.
-3. Click **Import N contacts**. On a project, the button reads **Import N contacts to project**. The button shows how far along the import is. Stay on the page until it finishes.
+3. Click **Import N contacts**. On a wedding, the button reads **Import N contacts to project**. The button shows how far along the import is. Stay on the page until it finishes.
 
 Envoy calls out a row when:
 
 - The name or email is missing
 - The email address is not valid
 - The website is not a valid web address, such as example.com
-- The name, phone number, or website is too long
+- The name, type, phone number, or website is too long
 - The email is the example from the template
 - The same email appears more than once in the file
-- The contact is already in **Contacts**
+- The contact is already in your contact book
 
-Fix a name or email right on the row, or leave a flagged row unchecked. For a website or phone number, fix it in your file, or leave the row unchecked. Envoy asks you to fix or uncheck flagged rows before it imports. See [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
+Fix a name, email, or type right on the row, or leave a flagged row unchecked. For a website or phone number, fix it in your file, or leave the row unchecked. Envoy asks you to fix or uncheck flagged rows before it imports. See [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
 
-The template example cannot be selected and is not imported. A duplicate email in the file starts unchecked. A contact already in **Contacts** cannot be selected again on this page, and on a project Envoy adds that contact to the project instead.
+The template example cannot be selected and is not imported. A duplicate email in the file starts unchecked. A contact already in your contact book cannot be selected again on **Contact book**, and on a wedding Envoy adds that contact to the wedding instead.
 
 When a contact matches a verified Envoy listing with the same email or the same name, Envoy offers a choice that begins with "Use the verified listing". When that listing applies, the contact can show **Onboarded to Envoy**. See [Contact badges explained](/help-center/contacts/contact-badges-explained).
 
@@ -102,21 +99,26 @@ After the import, Envoy summarizes what happened:
 - Contacts added to the project
 - Contacts skipped
 
-Click **Import another file** to bring in another file, or click **Done** to close the panel.
+Click **Import another file** to bring in another file, or click **Done** to close the window.
 
 If a file does not upload, a row is flagged, or an import stops partway, see [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
 
 ## Edit a contact
 
-These steps are on the **Contacts** page.
+1. Select the contact in the list to open its card.
+2. Open the **⋯** menu on the card and select **Edit**.
+3. Update **Name**, **Email**, **Vendor type**, **Phone**, **Website**, or the address. You can leave **Email** blank. A contact without an email can't be used for outreach.
+4. Click **Save changes**, or click **Cancel** to leave the contact unchanged. **Cancel** and **Save changes** sit at the bottom of the card. On a phone, they stretch across the bottom of the screen.
 
-1. Click **Edit** beside **Import from file**. The button switches to **Done**.
-2. On the contact, click **Edit**.
-3. Update **Name**, **Email**, or **Website**. You can leave **Email** blank. A contact without an email can't be used for outreach.
-4. Click **Save**, or **Cancel** to leave the contact unchanged.
-5. Click **Done** when you finish.
+If you try to leave before saving, Envoy asks **Discard your changes?** Click **Keep editing** to go back to your edits, or **Discard changes** to leave without saving.
 
-On a project's **Contacts** section, **Edit** also switches to **Done**. That list does not have a per-contact **Edit**.
+You can edit a contact on **Contact book** or on a wedding's **Contacts** tab, under **All**.
+
+### Change a contact's vendor type
+
+**Vendor type** decides which group a contact appears under when your list is sorted by **Type**, and Envoy uses it when it drafts outreach to that contact. Choose one from the list, or select **Add your own…** to type a new one.
+
+Your changes are private to you. If a contact comes from a shared Envoy listing, the listing keeps its own type and details, and your list shows yours. Choosing the listing's own type, or leaving **Vendor type** blank, goes back to the listing's type. To undo all your edits to a shared contact, select **Revert** on its card, then **Yes**.
 
 ## Trusted listing matches
 
@@ -126,20 +128,18 @@ When adding a contact, Envoy may detect an existing trusted listing:
 
 Choose one:
 
-- **Use listing** — Link to the verified or existing listing in Envoy's directory
+- **Use listing** (**Add listing** on a wedding) — Link to the verified or existing listing in Envoy's directory
 - **Create separate contact** — Save as a standalone entry in your directory
 
 <Snippet file="snippets/badge-onboarded.mdx" />
 
-## Remove a contact
+## Delete a contact
 
-These steps are on the **Contacts** page.
+1. Select the contact in **Contact book**.
+2. Open the **⋯** menu on its card and select **Delete**.
+3. When Envoy asks **Delete [name] from your contacts?**, click **Delete**, or click **Cancel** to keep the contact.
 
-1. Click **Edit** beside **Import from file**.
-2. On the contact, click **Remove**.
-3. When the row shows **Remove?**, click **Yes**, or click **Cancel** to keep the contact.
-
-On a wedding's **All** list, the row action is **Detach**. **Detach** still asks **Remove?** and then **Yes** or **Cancel**.
+On a wedding, the menu action is **Remove from project**. It takes the contact off that wedding only and keeps them in **Contact book**.
 
 ## Related
 
