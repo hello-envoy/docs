@@ -36,7 +36,7 @@ Check these before you upload:
 - **File type:** CSV (.csv) only. Excel and Word files can't be uploaded directly.
 - **Size:** Up to 10 MB, and up to 2,000 contacts per file.
 - **Required:** Each contact needs a name and an email address. Phone, website, and type are optional.
-- **Column headings:** Put headings in the first row, matching the template: **Name**, **Email**, **Phone**, **Website**, and **Type**. Without headings, Envoy tries to work out which column is which, and you can choose each contact's type while you review.
+- **Column headings:** Put headings in the first row. Envoy recognizes **Name** (or **Vendor Name**, **Business Name**, **Company**), **Email**, **Phone**, **Website**, and **Type** (or **Vendor Type**, **Category**, **Service**). A **Company** or **Business Name** column fills the contact name. If a file has both a business-name column and a **Name** column, Envoy uses the business-name column. Without headings, Envoy tries to work out which column is which, and you can choose each contact's type while you review.
 - **Separators:** Commas, semicolons, and tabs all work. Blank rows are skipped, and so are rows with no name and no email.
 - **Length:** A name can be up to 200 characters, a phone number up to 40, a website up to 500, and a type up to 120.
 - **Website:** Use a web address like example.com.
