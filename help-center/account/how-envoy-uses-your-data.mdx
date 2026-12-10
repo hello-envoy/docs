@@ -26,6 +26,7 @@ When you connect Gmail or Outlook, or when you sign in with Google or Microsoft,
 | Read email with your project contacts (the service providers you add to a project) | Check new mail for messages that involve contacts you've linked to an active project, and show those conversations in **Outreach** |
 | Send only the messages you approve | Send outreach or replies, including files you attach, only after you review the recipient, subject, body, and attachments and choose to send |
 | Keep Gmail or Outlook in step with Envoy | Mark a thread read or unread when you reply, close, or reopen it in Envoy, and add Envoy's own labels (Gmail) or categories (Outlook) so contact mail is organized by project |
+| Read your saved Google or Outlook contacts | Show them when you choose **Import from email**, so you can pick who to add to your contact book. Envoy saves only the people you select and never changes or deletes your contacts |
 
 Envoy needs every permission on the list. If one is left unchecked, Envoy asks you to try again.
 
@@ -35,7 +36,7 @@ When you create an account, you also check:
 
 Envoy shows this short summary wherever you connect an inbox:
 
-> Envoy reads email with your project contacts, sends only messages you approve, can mark threads read and label vendor mail by project, never deletes mail, never uses mailbox data for training, and can be disconnected anytime.
+> Envoy reads email with your project contacts, sends only messages you approve, can mark threads read and label vendor mail by project, reads your contacts only when you import them, never deletes mail, never uses mailbox data for training, and can be disconnected anytime.
 
 ## What Envoy stores from your inbox
 
@@ -68,6 +69,14 @@ You may see a banner at the top of Envoy:
 
 This appears when your connected inbox was set up to read and send email, and Envoy now needs a few additional permissions to keep your inbox in step. The banner button is **See what's new**.
 
+If you already updated your connection earlier, the banner is shorter:
+
+> **New: import your Google contacts** (or **Outlook contacts**)
+>
+> Reconnect [your email] to bring the people you already email into your contact book. Sync and sending keep working until you do.
+
+It asks for one new permission, to read your saved contacts when you choose **Import from email**. The banner button is the same: **See what's new**.
+
 The banner cannot be dismissed. Reconnecting is the only way to clear it. Until you reconnect, syncing and sending keep working as they do today.
 
 This is different from **Reauthorization required**, which means your connection expired or was revoked and outreach cannot send until you reconnect. See [Inbox reauthorization](/help-center/troubleshooting/inbox-reauthorization).
@@ -80,10 +89,11 @@ If you sign in again with Google or Microsoft, you may be asked to approve the n
 2. Review **What's new**, then click **Next**.
 3. Follow the Google or Microsoft steps, then continue to approve the permissions.
 
-On **What's new**, Envoy explains that it can now tidy up Gmail or Outlook for you. After you reconnect and approve the new permissions:
+On **What's new**, Envoy explains what the new permissions turn on. After you reconnect and approve them:
 
 - When you reply to a contact or close a thread in Envoy, those emails are marked read in Gmail or Outlook, so you don't have to catch up twice.
 - Each thread linked to a project gets an Envoy label or category (for example, **Envoy/** plus the wedding name), and nothing leaves your inbox.
+- You can import your saved Google or Outlook contacts with **Add**, then **Import from email**. See [Import contacts from Gmail or Outlook](/help-center/contacts/import-contacts-from-email). Envoy reads your contacts only when you import, and saves only the people you pick.
 
 Envoy never deletes your email. It only changes labels or categories it creates. Yours stay as they are. You can disconnect anytime in **Settings**.
 

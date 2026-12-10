@@ -1,0 +1,89 @@
+---
+title: "Import contacts from a CSV file"
+sidebarTitle: "Import From A CSV File"
+description: "Upload a CSV file to add many vendors at once. Check your file, review each row, and import. Importing only saves contacts. Envoy doesn't email anyone."
+icon: "file-csv"
+---
+
+## What you'll accomplish
+
+Add many vendors to your contact book at once from a CSV file, which is a spreadsheet saved as a .csv file. Each contact needs a name and an email address. Phone, website, and type are optional.
+
+Importing only saves contacts. Envoy doesn't email anyone. When you import from a wedding (a project in Envoy), Envoy also adds the contacts to that wedding. When you import from **Contact book**, the contacts are saved to your contact book only, and you can add them to a wedding later with **From contact book**.
+
+## File requirements
+
+Check these before you upload:
+
+- **File type:** CSV (.csv) only. Excel and Word files can't be uploaded directly.
+- **Size:** Up to 10 MB, and up to 2,000 contacts per file.
+- **Required:** Each contact needs a name and an email address. Phone, website, and type are optional.
+- **Column headings:** Put headings in the first row. Envoy recognizes **Name** (or **Vendor Name**, **Business Name**, **Company**), **Email**, **Phone**, **Website**, and **Type** (or **Vendor Type**, **Category**, **Service**). A **Company** or **Business Name** column fills the contact name. If a file has both a business-name column and a **Name** column, Envoy uses the business-name column. Put the name you want to see in Envoy in the business-name column, or remove that column before you upload. Without headings, Envoy tries to work out which column is which, and you can choose each contact's type while you review.
+- **Separators:** Commas, semicolons, and tabs all work. Blank rows are skipped, and so are rows with no name and no email.
+- **Length:** A name can be up to 200 characters, a phone number up to 40, a website up to 500, and a type up to 120.
+- **Website:** Use a web address like example.com.
+- **Characters:** Save as **CSV UTF-8** so names with accents or special characters look right.
+
+## Import a file
+
+1. In **Contact book**, select **Add**, then **Import**. On a wedding, open **Contacts**, then **All**, and select **Add**, then **Import**. Envoy opens a window titled **Import contacts**.
+2. Optional: Click **Download a CSV template** to see the columns Envoy expects.
+3. If your list is in Excel or Google Sheets, save or download the sheet as a CSV file.
+4. Drop your CSV file on the window, or browse for one.
+
+The template columns are **Name**, **Email**, **Phone**, **Website**, and **Type**. The template includes one example row. Envoy never imports that example row.
+
+<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-upload.png" alt="The Import contacts window with a Download a CSV template link and a place to drop a file" />
+<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-upload-dark.png" alt="The Import contacts window with a Download a CSV template link and a place to drop a file" />
+
+## Review the contacts
+
+While Envoy reads your file, the window shows how many contacts it has checked. Then it shows **Found N contacts in**, followed by the file name. When a file has more than 2,000 contacts, Envoy shows the first 2,000 and tells you to split the file and import the rest separately.
+
+<img noZoom className="block dark:hidden" src="/images/projects/import-contacts-review.png" alt="The Import contacts window listing two contacts found in a file, each with a name, email, and vendor type to review" />
+<img noZoom className="hidden dark:block" src="/images/projects/import-contacts-review-dark.png" alt="The Import contacts window listing two contacts found in a file, each with a name, email, and vendor type to review" />
+
+1. Edit **Name**, **Email**, or **Vendor type** on a row that needs a change. Phone and website are shown under the name and email.
+2. Check the contacts you want to import. Click **Select all** to check every row you can import, including rows that started unchecked.
+3. Click **Import N contacts**. On a wedding, the button reads **Import N contacts to project**. The button shows how far along the import is. Stay on the page until it finishes.
+
+### Flagged rows
+
+Envoy flags a row when:
+
+- The name or email is missing
+- The email address is not valid
+- The website is not a valid web address, such as example.com
+- The name, type, phone number, or website is too long
+- The email is the example from the template
+- The same email appears more than once in the file
+- The contact is already in your contact book
+
+Fix a name, email, or **Vendor type** right on the row. A flagged row that stays checked stops the import until you fix it. Uncheck a flagged row to skip that contact: Envoy does not import it. You can't edit a phone number or website on the review screen, so fix it in your file and upload the file again, or uncheck the row to skip that contact.
+
+The template example cannot be selected and is not imported. A row with the same email as an earlier row starts unchecked. Check it only if it's a different person who shares that inbox. Envoy flags only repeated emails. Two rows with the same name but different emails are not flagged, so look for repeated names yourself.
+
+A contact already in your contact book cannot be selected again on **Contact book**. On a wedding, Envoy adds that contact to the wedding instead.
+
+When a contact matches a verified Envoy listing with the same email or the same name, Envoy offers a choice that begins with "Use the verified listing". When that listing applies, the contact can show **Onboarded to Envoy**. See [Contact badges explained](/help-center/contacts/contact-badges-explained).
+
+If a file doesn't upload or a row stays flagged, see [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import).
+
+## Read the summary
+
+After the import, Envoy summarizes what happened:
+
+- New contacts
+- Verified listing links
+- Contacts already there
+- Contacts added to the project
+- Contacts skipped
+
+Click **Import another file** to bring in another file, or click **Done** to close the window.
+
+## Related
+
+- [Add contacts](/help-center/contacts/add-contacts)
+- [Add a contact manually](/help-center/contacts/add-a-contact-manually)
+- [Import contacts from Gmail or Outlook](/help-center/contacts/import-contacts-from-email)
+- [Troubleshoot a contact file import](/help-center/troubleshooting/common-issues#contact-file-import)

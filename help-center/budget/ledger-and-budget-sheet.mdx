@@ -9,6 +9,8 @@ icon: "table"
 
 Work in the **Ledger** and **Budget** sheet to update items and categories, review totals, and export a CSV file.
 
+Envoy tracks your numbers only. It does not move money, charge cards, or email anyone.
+
 ## Open Manage
 
 Click **Manage** to work in a table view. Click **Summary** to return to the overview.
@@ -17,29 +19,67 @@ Click **Manage** to work in a table view. Click **Summary** to return to the ove
 
 **Ledger** lists every contribution and every expense. You can:
 
-- Change the **Type**, **Item**, **Budget Category**, **Amount**, **Paid** checkbox, **Due Date**, **Paid on** date, **Who paid**, **Vendor**, and **Note** on a row
+- Change the **Type**, **Item**, **Budget** (the column for each item's budget category, called **Budget Category** on the form), **Amount**, **Paid** checkbox, **Due Date**, **Paid on** date, **Paid by**, **Paid to**, and **Note** on a row
 - Drag a row by its handle to change the order, or click the row number to edit or delete it
 - Filter and sort by a column, then click **Clear filters** to show everything again
 - Click **Add ledger item** at the bottom
 
-The totals at the bottom are **Contributions**, **Spent**, **Planned**, and **Left of contributions**. **Left of contributions** is what's left of the money coming in after **Spent** and **Planned**. It is separate from **Remaining** and **Left to budget**. Those totals always include all items, even when filters are on.
+The totals at the bottom are **Contributions**, **Spent**, **Planned**, and **Left of contributions**. Hover over the (i) beside **Contributions**, **Spent**, or **Planned** for a short explanation:
 
-<img noZoom className="block dark:hidden" src="/images/projects/budget-ledger.png" alt="The ledger with contribution, deposit, retainer, and payment rows, and totals including Left of contributions" />
-<img noZoom className="hidden dark:block" src="/images/projects/budget-ledger-dark.png" alt="The ledger with contribution, deposit, retainer, and payment rows, and totals including Left of contributions" />
+- **Contributions**: Money coming in to pay for the wedding, such as a gift from parents or the couple's savings.
+- **Spent**: Money already paid out, such as a deposit or a paid invoice.
+- **Planned**: Payments you expect to make but have not paid yet, such as a balance due before the event.
+
+**Left of contributions** is what's left of the money coming in after **Spent** and **Planned**. It is separate from **Remaining**, which is what a budget category has left after **Spent** and **Planned**, and from **Left to budget**, which compares your budget categories with your contributions. Those totals always include all items, even when filters are on.
+
+<img noZoom className="block dark:hidden" src="/images/projects/budget-ledger.png" alt="The ledger with contribution and deposit rows, a Note column, and the Contributions, Spent, Planned, and Left of contributions totals" />
+<img noZoom className="hidden dark:block" src="/images/projects/budget-ledger-dark.png" alt="The ledger with contribution and deposit rows, a Note column, and the Contributions, Spent, Planned, and Left of contributions totals" />
 
 ## Add or edit a ledger item
 
-**Add ledger item** and **Edit ledger item** use the same form.
+**Add ledger item** and **Edit ledger item** use the same form. The fields you see depend on the **Type**.
 
-1. Choose a **Type**. **Contribution** is money coming in. Every other type is money going out, or a refund of it. For a **Refund**, enter a positive **Amount**. Once it is **Paid**, Envoy subtracts that amount from **Spent**. A refund that is not paid yet does not count toward **Planned**.
+### Money going out
+
+1. Choose a **Type**, such as a deposit or a payment. For a **Refund**, enter a positive **Amount**. Once it is **Paid**, **Spent** goes down by that amount, and **Left of contributions** goes up by the same amount. A refund that is not paid yet does not count toward **Planned**.
+2. Optional: Choose a **Budget Category**. Leave it on **No budget category** if you don't want one. Planned items count toward **Planned** in that category, and paid items toward **Spent**.
+3. Enter the **Item**, such as a venue deposit.
+4. Enter an **Amount**.
+5. Choose a **Due Date**. If you set a **Deadline** (the wedding date) in **Edit project**, you can pick a shortcut such as **6 mo before** or **Project date**.
+6. Optional: Check **Paid**. You can also set a **Paid on** date. The date field shows **Today** until you pick one.
+7. Optional: Choose **Paid by**, the person who paid, such as the couple, a parent, etc. It's only a note on the item, so it doesn't change any contribution or the **Contributions** total. The list shows only the people you've added to this wedding, not the contacts in your contact book. Click **Add person** to add someone new, enter their **Name**, and click **Add**.
+8. Optional: Choose **Paid to**, the vendor you paid, from the vendors already on this wedding, or leave **None**.
+9. Optional: Add a **Note**. Use the toolbar to make text **Bold** or *Italic*, add a bulleted list, or add a link. A note can be up to 2,000 characters.
+10. Click **Add ledger item**, or **Save** if you are editing. Click **Cancel** to close without saving.
+
+<img noZoom className="block dark:hidden" src="/images/projects/budget-ledger-item-form.png" alt="The Add ledger item form with Type and Budget Category, then Item, Amount, Due Date, Paid, Paid on, Paid by, Paid to, and a Note box" />
+<img noZoom className="hidden dark:block" src="/images/projects/budget-ledger-item-form-dark.png" alt="The Add ledger item form with Type and Budget Category, then Item, Amount, Due Date, Paid, Paid on, Paid by, Paid to, and a Note box" />
+
+### A contribution
+
+1. Choose **Contribution** as the **Type**. A contribution is money coming in.
 2. Enter an **Amount**.
-3. For a contribution, enter the **Contributor**. For any other type, enter **What it is for**.
-4. For money going out, optionally choose a **Budget Category**. Planned items count toward **Planned** in that category, and paid items toward **Spent**.
-5. Optional: Check **Paid**. You can also set a **Paid date**. The date field shows **Today** until you pick one.
-6. Choose a **Due Date**. If you set a **Deadline** (the wedding date) in **Edit project**, you can pick a shortcut such as **6 mo before** or **Project date**.
-7. Optional: Choose a **Vendor** from the service providers already on this wedding, or leave **None**.
-8. Optional: Click **More** to add a **Note**, or to choose **Who paid**, such as the couple, a parent, etc. **Who paid** is a label on the item. It does not change a **Contributor** amount. Click **Add person** if you need to add someone new, enter their **Name**, and click **Add**.
-9. Click **Add ledger item**, or **Save** if you are editing. Click **Cancel** to close without saving.
+3. Enter the **Contributor**, such as the couple or a parent.
+4. Optional: Add a **Note**.
+5. Click **Add ledger item**, or **Save** if you are editing.
+
+**Paid by** is separate from **Contributor**. To record what each parent put in, add each parent as their own contribution with their own **Amount**.
+
+## Notes in the ledger
+
+The **Note** column shows one line of each note, with any bold, italic, or bullets. Hover over a note to see more of it. Click the note to open it and edit it.
+
+1. Click the note in the **Note** column.
+2. Edit the note, and use the toolbar to format it.
+3. Click **Save**, or click away from the note, to keep your changes. Click **Cancel** or press Escape to undo them.
+
+<img noZoom className="block dark:hidden" src="/images/projects/budget-ledger-note.png" alt="A note open for editing on a ledger row, with Bold, Italic, bulleted list, and link buttons, and Cancel and Save" />
+<img noZoom className="hidden dark:block" src="/images/projects/budget-ledger-note-dark.png" alt="A note open for editing on a ledger row, with Bold, Italic, bulleted list, and link buttons, and Cancel and Save" />
+
+<img noZoom className="block dark:hidden" src="/images/projects/budget-ledger-note-hover.png" alt="A note's full text shown in a small box when you hover over it in the Note column" />
+<img noZoom className="hidden dark:block" src="/images/projects/budget-ledger-note-hover-dark.png" alt="A note's full text shown in a small box when you hover over it in the Note column" />
+
+In the ledger, links in a note show as underlined text. To open a link, open the note to edit it. On a phone, links in a note open from the card.
 
 ## Budget sheet
 
@@ -49,11 +89,14 @@ Add a **Budget Category** if you need one. Enter a name, such as the venue, cate
 
 **Total budgeted** is the sum of the budget categories, with how much is left to budget or over.
 
-Spending with no **Budget Category** still appears in the sheet.
+Spending with no budget category still appears in the sheet, under **No budget category**.
+
+<img noZoom className="block dark:hidden" src="/images/projects/budget-sheet.png" alt="The Budget sheet with budget categories, their Budgeted amounts, calculated Spent, Planned, and Remaining, and a Total budgeted row" />
+<img noZoom className="hidden dark:block" src="/images/projects/budget-sheet-dark.png" alt="The Budget sheet with budget categories, their Budgeted amounts, calculated Spent, Planned, and Remaining, and a Total budgeted row" />
 
 ## Export
 
-Click **Export** to download a CSV file of the **Ledger** or the **Budget** sheet, depending on which view is open.
+Click **Export** to download a CSV file of the **Ledger** or the **Budget** sheet, depending on which view is open. The ledger file uses the headings **Type**, **Item**, **Budget Category**, **Amount**, **Status**, **Due date**, **Paid date** (the **Paid on** date), **Paid by**, **Paid to**, and **Note**. The budget sheet file starts with **Budget Category**.
 
 ## Related
 
