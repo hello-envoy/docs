@@ -23,7 +23,7 @@ When you connect Gmail or Outlook, or when you sign in with Google or Microsoft,
 
 | What you approve | What Envoy uses it for |
 |---|---|
-| Read email with your project contacts (the service providers you add to a project) | Check new mail for messages that involve contacts you've linked to an active project, and show those conversations in **Outreach** |
+| Read email with the contacts in your contact book (the service providers you add) | Check new mail in your inbox and Sent folder for messages to or from your contacts, show them in **Inbox**, and, when you ask, search your mailbox or list a label, folder, or category so you can import threads |
 | Send only the messages you approve | Send outreach or replies, including files you attach, only after you review the recipient, subject, body, and attachments and choose to send |
 | Keep Gmail or Outlook in step with Envoy | Mark mail read when you reply to or close a thread, or open a message, in Envoy. If you turn on **Label project mail in your inbox**, add Envoy's own labels (Gmail) or categories (Outlook) so contact mail is organized by wedding |
 | Read your saved Google or Outlook contacts | Show them when you choose **Import from email**, so you can pick who to add to your contact book. Envoy saves only the people you select and never changes or deletes your contacts |
@@ -42,11 +42,19 @@ Envoy shows this short summary wherever you connect an inbox:
 
 Envoy is not a general email app, and it does not keep your whole inbox.
 
-When new mail arrives, Envoy looks at limited details — From, To, Subject, and Date — and checks whether the sender or recipient is a contact linked to an active project. If it is not a match, Envoy discards those details and does not store them. Personal emails from family, work, or your bank stay out of Envoy.
+When new mail arrives in your inbox or Sent folder, Envoy looks at limited details — From, To, Cc, Subject, and Date — and checks whether the sender or a recipient is a contact in your contact book. If it is not a match, Envoy discards those details and does not store them. Personal emails from family, work, or your bank stay out of Envoy.
 
-If it is a match, if you sent the message through Envoy, or if you add the thread yourself with **Import Thread** or **Import Project Mail**, Envoy stores the message in that project's **Outreach** conversation, including normal file attachments when they are available. Envoy does not fetch or store attachments from messages that do not match an active project contact.
+If it is a match, or if you sent the message through Envoy, Envoy stores the message in your **Inbox**. This includes mail from a contact who isn't on any wedding yet. Once the thread is on a wedding, it shows in that wedding's **Inbox** too.
 
-Matching messages may also be used to prepare a reply draft for you to review. Drafts are never sent automatically, and file contents are not included in that draft preparation.
+When you search your mailbox with **Import Thread**, or open a Gmail label or an Outlook folder or category with **Import Project Mail**, Envoy shows the subject, sender, and date of the matching threads. It doesn't keep those search results. It stores a thread's full history only when you add that thread to a wedding.
+
+Envoy saves file attachments only for threads that are on one of your weddings.
+
+To recognize your own messages and keep your addresses off the recipients of your replies, Envoy also reads the addresses your mailbox sends from.
+
+To suggest which wedding a new thread belongs to, Envoy uses the thread's subject, its sender, To, and Cc addresses, the start of the message, and the names and dates of your weddings. Search and import results aren't used for this.
+
+Messages on your weddings may also be used to prepare a reply draft for you to review, short summaries of the email and the draft, and **Envoy’s take** beside the draft. Drafts are never sent automatically, and file contents are not included in that draft preparation.
 
 Mailbox data is never used to create, train, or improve a general AI model. That stays true even if you turn on the optional model-improvement preference in **Settings > Data & Privacy**.
 
