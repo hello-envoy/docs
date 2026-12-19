@@ -42,6 +42,20 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Needs refresh for SCRUM-445.** [PM #241](https://github.com/hello-envoy/envoy-project-management/pull/241) changed the intro text in the **Import contacts** window to say the file follows the template. Refresh `projects/import-contacts-upload.png` and `projects/import-contacts-upload-dark.png` from Prod with the same crop of the window before a file is chosen. No file needs to be uploaded, and no data changes.
 
+**Prod capture attempt, Dec 19 (SCRUM-440 and SCRUM-445).** Light and dark captures were taken in Prod, but none are in the pages yet. All 11 placeholder comments stay, so no page shows a broken image. The cropped tries are kept outside the repo for review. Why each one is held back:
+
+- `outreach/global-inbox`: **Inbox** was empty and shows **You’re all caught up**, not the **Maybe:** and **Already added to** cards. The left menu lists smoke-test projects.
+- `outreach/global-inbox-review` and `outreach/envoys-take`: not captured. **Inbox** was empty, and Prod threads are unsent drafts, so **Show details** showed only contact details.
+- `outreach/add-threads-import-thread`: shows Jonathan's own name and email addresses, and a mouse pointer. Needs a demo mailbox.
+- `outreach/add-threads-import-project-mail`: **Source** and **Project** are not chosen, so it shows the empty "Choose a label, folder, or category" state and **Add 0 threads**.
+- `outreach/thread-view`: shows an unsent draft in the composer, not **Sent**/**Received** bubbles. The left menu lists smoke-test projects.
+- `outreach/new-message`: the light shot has the details panel open and a text cursor, and the dark shot doesn't, so the pair doesn't match. The left menu lists smoke-test projects.
+- `projects/project-overview` and `projects/today-emails`: the project is named **Prod smoke bebdb61**, and the left menu lists smoke-test projects. The dark shots also show a desktop date tooltip over the help button.
+- `account/project-defaults`: the light shot has a mouse pointer beside the first switch. The dark shot is clean.
+- `projects/import-contacts-upload`: the light shot has a mouse pointer in the window. The dark shot is clean.
+
+To finish, recapture from a demo wedding with sample contacts and a demo mailbox, with the pointer moved off the app, and set Appearance back to System afterward.
+
 **Not recaptured.** These files are unchanged. `dashboard-empty` is not on a page. `consent-preferences` and `vendor-pending` are still on their pages:
 
 | Files | Why |
