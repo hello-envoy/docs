@@ -7,7 +7,7 @@ icon: "file-csv"
 
 ## What you'll accomplish
 
-Add many vendors to your contact book at once from a CSV file, which is a spreadsheet saved as a .csv file. Each contact needs a name and an email address. Phone, website, and type are optional.
+Add many vendors to your contact book at once from a CSV file, which is a spreadsheet saved as a .csv file. The file needs to follow the Envoy template, which has a **Name** and **Email** for each contact, and a **Phone**, **Website**, and **Type** if you have them.
 
 Importing only saves contacts. Envoy doesn't email anyone. When you import from a wedding (a project in Envoy), Envoy also adds the contacts to that wedding. When you import from **Contact book**, the contacts are saved to your contact book only, and you can add them to a wedding later with **From contact book**.
 
@@ -17,8 +17,8 @@ Check these before you upload:
 
 - **File type:** CSV (.csv) only. Excel and Word files can't be uploaded directly.
 - **Size:** Up to 10 MB, and up to 2,000 contacts per file.
-- **Required:** Each contact needs a name and an email address. Phone, website, and type are optional.
-- **Column headings:** Put headings in the first row. Envoy recognizes **Name** (or **Vendor Name**, **Business Name**, **Company**), **Email**, **Phone**, **Website**, and **Type** (or **Vendor Type**, **Category**, **Service**). A **Company** or **Business Name** column fills the contact name. If a file has both a business-name column and a **Name** column, Envoy uses the business-name column. Put the name you want to see in Envoy in the business-name column, or remove that column before you upload. Without headings, Envoy tries to work out which column is which, and you can choose each contact's type while you review.
+- **Required:** The first row must have **Name** and **Email** columns. Each contact needs a name and an email address.
+- **Template columns:** Use the Envoy template's column headings: **Name**, **Email**, **Phone**, **Website**, and **Type**. **Name** and **Email** are required. **Phone**, **Website**, and **Type** are optional. The columns can be in any order, and the headings can be in any case, such as **EMAIL**. Envoy ignores any other columns. A heading such as **Company**, **Vendor Name**, or **Email Address** doesn't count, so rename it to **Name** or **Email**, or copy your contacts into the template.
 - **Separators:** Commas, semicolons, and tabs all work. Blank rows are skipped, and so are rows with no name and no email.
 - **Length:** A name can be up to 200 characters, a phone number up to 40, a website up to 500, and a type up to 120.
 - **Website:** Use a web address like example.com.
@@ -27,9 +27,10 @@ Check these before you upload:
 ## Import a file
 
 1. In **Contact book**, select **Add**, then **Import**. On a wedding, open **Contacts**, then **All**, and select **Add**, then **Import**. Envoy opens a window titled **Import contacts**.
-2. Optional: Click **Download a CSV template** to see the columns Envoy expects.
-3. If your list is in Excel or Google Sheets, save or download the sheet as a CSV file.
-4. Drop your CSV file on the window, or browse for one.
+2. Click **Download a CSV template** to download `envoy-contacts-template.csv`.
+3. Open the template and copy your contacts into it, one contact per row, under **Name**, **Email**, **Phone**, **Website**, and **Type**. Delete the example row, or leave it: Envoy never imports it.
+4. If your list is in Excel or Google Sheets, save or download the sheet as a CSV file.
+5. Drop your CSV file on the window, or browse for one.
 
 The template columns are **Name**, **Email**, **Phone**, **Website**, and **Type**. The template includes one example row. Envoy never imports that example row.
 
@@ -63,7 +64,7 @@ Fix a name, email, or **Vendor type** right on the row. A flagged row that stays
 
 The template example cannot be selected and is not imported. A row with the same email as an earlier row starts unchecked. Check it only if it's a different person who shares that inbox. Envoy flags only repeated emails. Two rows with the same name but different emails are not flagged, so look for repeated names yourself.
 
-A contact already in your contact book cannot be selected again on **Contact book**. On a wedding, Envoy adds that contact to the wedding instead.
+A row for a contact already in your contact book is labeled **Already in contacts as** and the name you saved, for example **Already in contacts as Ana’s Florals**. On a wedding, it adds **will be added to this project**. On **Contact book**, that contact cannot be selected again. On a wedding, Envoy adds that contact to the wedding instead.
 
 When a contact matches a verified Envoy listing with the same email or the same name, Envoy offers a choice that begins with "Use the verified listing". When that listing applies, the contact can show **Onboarded to Envoy**. See [Contact badges explained](/help-center/contacts/contact-badges-explained).
 

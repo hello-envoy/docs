@@ -38,6 +38,12 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Not captured yet (SCRUM-378).** Import from email has no screenshot, because no capture exists. Add one in both themes when a test mailbox is available.
 
+**Captured for SCRUM-440 and SCRUM-445, Dec 19, 2026.** All 11 light and dark pairs were captured from Prod (https://app.hello-envoy.com) on Dec 19, 2026, after [PM #235](https://github.com/hello-envoy/envoy-project-management/pull/235) and [PM #241](https://github.com/hello-envoy/envoy-project-management/pull/241) were deployed, using the seeded Prod demo weddings **Okafor Wedding**, **Columbia Wedding**, and **Sutton & Brooks Wedding**. The pointer was parked off the app. Browser tabs, the address bar, and the desktop taskbar are cropped out. Full-app shots keep the left menu in frame. Window and card shots are cropped to the window or card.
+
+New: `outreach/global-inbox`, `outreach/global-inbox-review`, `outreach/add-threads-import-thread`, `outreach/add-threads-import-project-mail`, `outreach/thread-view`, `outreach/envoys-take`, and `projects/today-emails`. Recaptured: `projects/project-overview`, `outreach/new-message`, `account/project-defaults`, and `projects/import-contacts-upload` (refreshed for the CSV template text from PM #241).
+
+`outreach/add-threads-import-thread` and `outreach/add-threads-import-project-mail` use the existing Prod Gmail account, as approved, so they show that account's name and address on the sample Okafor threads.
+
 **Not recaptured.** These files are unchanged. `dashboard-empty` is not on a page. `consent-preferences` and `vendor-pending` are still on their pages:
 
 | Files | Why |
@@ -91,7 +97,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `contacts/contact-edit.png` | `contacts/contact-edit-dark.png` | `/contacts` and **All** | A contact's card in edit mode: **Name**, **Email**, **Vendor type**, **Phone**, **Website**, address, **Cancel**, and **Save changes**. Added for SCRUM-378. Sample demo contacts only. |
 | `contacts/contact-projects-timeline.png` | `contacts/contact-projects-timeline-dark.png` | `/contacts` and **All** | A contact card's **Projects** timeline. Added for SCRUM-378. Sample demo contacts only. |
 | `contacts/add-from-contact-book.png` | `contacts/add-from-contact-book-dark.png` | `/contacts` and **All** | The **Add from contact book** window with two contacts checked and **Add to project (2)**. The search text is blanked. Added for SCRUM-378. Sample demo contacts only. |
-| `import-contacts-upload.png` | `import-contacts-upload-dark.png` | `/contacts` and **All** | Crop of the **Import contacts** window before a file is chosen. Recaptured for SCRUM-378. |
+| `import-contacts-upload.png` | `import-contacts-upload-dark.png` | `/contacts` and **All** | Crop of the **Import contacts** window before a file is chosen, with the CSV template intro text. Recaptured for SCRUM-378; refreshed Dec 19, 2026 for SCRUM-445. |
 | `import-contacts-review.png` | `import-contacts-review-dark.png` | same panel | Review step after a `.csv` file. **Found 2 contacts in** the file, each row with a **Vendor type**, then **Import 2 contacts to project**. Recaptured for SCRUM-378 with sample demo rows. |
 | `project-contacts-toolbar.png` | `project-contacts-toolbar-dark.png` | `/projects/:uuid` **All** | Crop of the **Add** menu open on **All**, listing **From contact book**, **Find Vendors**, **Import from email**, **Import**, and **Add manually**. Recaptured for SCRUM-378. |
 
@@ -99,7 +105,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 
 | File | Dark | Page | Notes |
 |------|------|------|-------|
-| `new-message.png` | `new-message-dark.png` | `/projects/:uuid` **Inbox** | A draft in **Contacts**, then **Inbox** |
+| `new-message.png` | `new-message-dark.png` | `/projects/:uuid` **Inbox** | A blank **New Thread** in the composer, with **To**/**Cc** and the **+** (**New thread**) button. Recaptured Dec 19, 2026 for SCRUM-440. |
 | `attach-files.png` | `attach-files-dark.png` | `/projects/:uuid` **Inbox** | A file attached on that draft |
 
 ## account/
@@ -111,7 +117,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `email-connections.png` | `email-connections-dark.png` | `/account#email-accounts` | **Connected Email Accounts** |
 | `data-privacy.png` | `data-privacy-dark.png` | `/account` | Data & Privacy section (cropped) |
 | `default-location.png` | `default-location-dark.png` | `/account` | Default project location section (cropped) |
-| `project-defaults.png` | `project-defaults-dark.png` | `/account` | **Project Defaults** card with **Add all contacts to new projects** turned on (cropped). Added for SCRUM-378. |
+| `project-defaults.png` | `project-defaults-dark.png` | `/account` | **Project Defaults** card with **Add all contacts to new projects** and **Label project mail in your inbox** (cropped). Added for SCRUM-378; recaptured Dec 19, 2026 for SCRUM-440. |
 | `vendor-pending.png` | `vendor-pending-dark.png` | `/vendor/pending` | Pro pending approval. Not recaptured. |
 
 ## Legacy placeholders
