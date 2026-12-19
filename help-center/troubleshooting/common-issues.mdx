@@ -108,12 +108,23 @@ You may see "The selected file is empty," "Upload a .csv file," or "Contact file
 2. Make sure the file name ends in **.csv**.
 3. If the file is over 10 MB, split it into smaller files.
 
+### "This file does not match the Envoy template"
+
+Envoy shows "This file does not match the Envoy template. Its first row must have Name and Email columns (Phone, Website and Type are optional). Download the CSV template and copy your contacts into it." when the first row of your file doesn't have both a **Name** column and an **Email** column. This happens with files that have no headings, that use other headings such as **Company**, **Vendor Name**, or **Email Address**, or that have a title or note above the headings.
+
+1. In the **Import contacts** window, click **Download a CSV template**.
+2. Copy your contacts into the template, one contact per row, under **Name** and **Email**. Fill in **Phone**, **Website**, and **Type** if you have them.
+3. Delete the example row, or leave it. Envoy never imports it.
+4. Save the file as CSV and upload it again.
+
+The headings can be in any order and any case.
+
 ### Envoy found fewer contacts than I expected
 
 Envoy skips blank rows and any row that has neither a name nor an email. It also reads only the first 2,000 contacts in a file.
 
 1. Check that each contact is on its own row, with a name and an email address.
-2. Put headings such as **Name** and **Email** in the first row, so Envoy picks the right columns.
+2. Make sure the first row has the template's **Name** and **Email** headings, and that each contact is under them.
 3. If your list has more than 2,000 contacts, split it and import the files one at a time.
 
 ### A contact says "Duplicate email in this file" or "Already in contacts"
@@ -125,7 +136,7 @@ A row with the same email as an earlier row starts unchecked, so the same contac
 You may see "We could not read this file," "This file does not look like a CSV," or a message that begins "No contacts were found."
 
 1. Open the file on your computer and check that it opens normally and lists your contacts.
-2. Make sure each contact has a name and an email address. A heading at the top of each column, such as **Name** and **Email**, helps Envoy find them.
+2. Make sure the first row has **Name** and **Email** headings, as in the Envoy template, and that each contact has a name and an email address under them.
 3. Save the file again as **CSV UTF-8** and upload it.
 
 If names look wrong or Envoy says some characters could not be read, saving as **CSV UTF-8** and uploading again fixes it.
