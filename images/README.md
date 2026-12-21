@@ -32,9 +32,17 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Needs recapture for SCRUM-415.** `getting-started/project-wizard` and `projects/project-wizard` still show the old two-step **Essentials** form. Recapture both as the single-screen **New project** form after this reaches Prod. Use a sample project only. No real customer data.
 
-**Captured for SCRUM-428.** `projects/edit-project.png` and `projects/edit-project-dark.png` show the **Edit project** window from production after [PM #192](https://github.com/hello-envoy/envoy-project-management/pull/192), cropped to the window, with sample values only. The **Project** tab screenshot was recaptured for SCRUM-363; see below.
+**Needs recapture for SCRUM-443** once [PM #249](https://github.com/hello-envoy/envoy-project-management/pull/249) is live in Prod. Use a sample project only. No real customer data.
 
-**Captured for SCRUM-363.** Over-budget production captures after [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196), with sample demo data only. Cropped to exclude the browser chrome, sidebar, personal info, and a clock tooltip. Files: `projects/budget-setup.png`, `projects/budget-summary.png` (Sankey, with a dark twin added for SCRUM-380), `projects/budget-donut.png`, `projects/budget-payments.png`, `projects/budget-ledger.png`, and `projects/project-details.png` (with dark siblings). The summary pair is cropped to the summary bar and Sankey, without the tab row, so the light and dark frames match.
+- `getting-started/project-wizard` and `projects/project-wizard`: the date field is **Project End Date**.
+- `projects/edit-project`: the same label in **Edit project**.
+- `projects/budget-summary`: the chart controls are icon tabs. **Sankey** and **Donut** stay as the tooltips. The current pair already includes that text tab row.
+- `outreach/global-inbox` and `outreach/global-inbox-dark`: on a phone the two card buttons share the row. Recapture the dark shot for the **Review** button.
+- Desktop rail and tab shots: `projects/dashboard-populated`, `projects/project-overview`, `projects/project-chat`, and `outreach/waiting-dashboard`. The left rail shows the date before the location, the attention count lines up with the Inbox count, and **Today**, **Contacts**, and **Project** keep their labels.
+
+**Captured for SCRUM-428.** `projects/edit-project.png` and `projects/edit-project-dark.png` show the **Edit project** window from production after [PM #192](https://github.com/hello-envoy/envoy-project-management/pull/192), cropped to the window, with sample values only. The **Project** tab screenshot was recaptured for SCRUM-363; see below. Recapture pending for SCRUM-443 / PM #249 once live in Prod: the date field is **Project End Date**.
+
+**Captured for SCRUM-363.** Over-budget production captures after [PM #196](https://github.com/hello-envoy/envoy-project-management/pull/196), with sample demo data only. Cropped to exclude the browser chrome, sidebar, personal info, and a clock tooltip. Files: `projects/budget-setup.png`, `projects/budget-summary.png` (Sankey, with a dark twin added for SCRUM-380), `projects/budget-donut.png`, `projects/budget-payments.png`, `projects/budget-ledger.png`, and `projects/project-details.png` (with dark siblings). The summary pair includes the summary bar, the **Sankey** / **Donut** chart tab row, and the Sankey graph, so the light and dark frames match. Recapture pending for SCRUM-443 / PM #249 once live in Prod: those text tabs become icon tabs.
 
 **Not captured yet (SCRUM-378).** Import from email has no screenshot, because no capture exists. Add one in both themes when a test mailbox is available.
 
@@ -66,7 +74,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `search-results-badges.png` | `search-results-badges-dark.png` | `/` | Results with Onboarded/Unverified badges |
 | `registration-form.png` | `registration-form-dark.png` | `/register` | Create account + mailbox checkbox |
 | `consent-preferences.png` | `consent-preferences-dark.png` | `/onboarding/consent` | Choose your data preferences |
-| `project-wizard.png` | `project-wizard-dark.png` | first project after registration | Recapture: single-screen **New project** form (no Cancel or close control; Description and Location prefilled when possible; **N contacts selected** in the footer if contacts were chosen). Currently the old **Essentials** step. |
+| `project-wizard.png` | `project-wizard-dark.png` | first project after registration | Recapture: single-screen **New project** form (no Cancel or close control; Description and Location prefilled when possible; **N contacts selected** in the footer if contacts were chosen). Currently the old **Essentials** step. Also recapture once SCRUM-443 / PM #249 is live in Prod so the date field reads **Project End Date**. |
 | `journey-overview.svg` | — | — | Unused placeholder |
 
 ## projects/
@@ -74,13 +82,13 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | File | Dark | Page | Notes |
 |------|------|------|-------|
 | `dashboard-empty.png` | `dashboard-empty-dark.png` | `/dashboard` | No projects yet. Not recaptured. Not used on a page. |
-| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | Recent projects. Dark capture includes the white Envoy logo. |
-| `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Deadline**, **People** optional, **Cancel**, **Create project**). Currently the old **Essentials** step. |
-| `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today** |
-| `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding |
+| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | Recent projects. Dark capture includes the white Envoy logo. Recapture pending for SCRUM-443 / PM #249 once live in Prod: the left rail shows the date before the location. |
+| `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Project End Date**, **People** optional, **Cancel**, **Create project**). Currently the old **Essentials** step. Also recapture once SCRUM-443 / PM #249 is live in Prod so the date field reads **Project End Date**. |
+| `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today**. Recapture pending for SCRUM-443 / PM #249 once live in Prod: desktop tab labels stay visible, and the left rail shows the date first, with the attention count aligned. |
+| `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding. Recapture pending for SCRUM-443 / PM #249 once live in Prod: desktop tab labels stay visible, and the left rail shows the date first. |
 | `project-details.png` | `project-details-dark.png` | `/projects/:uuid` | **Project** with the wedding name, date, **Edit project details**, and **Budget**. Recaptured for SCRUM-363. Sample demo data. Cropped to exclude the sidebar and personal info. |
 | `budget-setup.png` | `budget-setup-dark.png` | `/projects/:uuid` **Budget** | Configure sheet, cropped to the dialog, showing **Left to budget** of -$2,000. Sample demo data. The **Next** button was covered by a clock tooltip in the raw capture and is not in the crop. |
-| `budget-summary.png` | `budget-summary-dark.png` | `/projects/:uuid` **Budget** | Summary bar and Sankey graph showing **Over budget** of $1,000. Light and dark cropped to the same area (no tab row). Dark captured for SCRUM-380. |
+| `budget-summary.png` | `budget-summary-dark.png` | `/projects/:uuid` **Budget** | Summary bar, **Sankey** / **Donut** chart tab row, and Sankey graph showing **Over budget** of $1,000. Light and dark cropped to the same area, including the chart tab row. Dark captured for SCRUM-380. Recapture pending for SCRUM-443 / PM #249 once live in Prod: text tabs become icon tabs. |
 | `budget-donut.png` | `budget-donut-dark.png` | `/projects/:uuid` **Budget** | Donut chart with Venue at $13,000 / $12,000, $1,000 over. Cropped to the chart card. |
 | `budget-payments.png` | `budget-payments-dark.png` | `/projects/:uuid` **Budget** | Full unclipped **Deposits and payments** timeline, including the rounded bottom edge. |
 | `budget-ledger.png` | `budget-ledger-dark.png` | `/projects/:uuid` **Budget** ledger | Ledger table and totals, with **Budget**, **Paid by**, **Paid to**, and **Note** columns. Recaptured for SCRUM-436 from production with sample demo data. Cropped to the table, without the sidebar or personal info. |
