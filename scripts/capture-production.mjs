@@ -107,7 +107,9 @@ async function redact(page, identity) {
 
     document.querySelectorAll('h1, h2').forEach((el) => {
       const text = (el.textContent || '').trim()
-      if (/^Jump back in,/i.test(text)) el.textContent = 'Jump back in, Demo'
+      if (/^(Good morning|Good afternoon|Good evening),/i.test(text)) {
+        el.textContent = text.replace(/,.*$/, ', Demo')
+      }
     })
 
     document.querySelectorAll('.planner-acct-head b').forEach((el) => {
@@ -269,7 +271,7 @@ async function openNewProjectWizard(page, baseUrl) {
   await gotoApp(page, appUrl(baseUrl, '/dashboard'))
   await page.evaluate(() => localStorage.removeItem('new-project-draft'))
   await page.reload({ waitUntil: 'domcontentloaded' })
-  await page.getByRole('button', { name: '+ New project' }).click()
+  await page.getByRole('button', { name: 'New project', exact: true }).click()
   await page.getByRole('heading', { name: 'Essentials' }).waitFor()
   await page.getByPlaceholder('Enter project title').fill('Our Charleston Wedding')
   await page.getByPlaceholder('Describe your project...').fill(
@@ -418,7 +420,7 @@ async function captureSignedIn(page, { root, baseUrl, scheme, pathFilter, weddin
       path: 'images/projects/dashboard-populated.png',
       run: async () => {
         await gotoApp(page, appUrl(baseUrl, '/dashboard'))
-        await page.getByRole('heading', { name: /Jump back in/i }).waitFor()
+        await page.getByRole('heading', { name: /Today['’]s Brief/i }).waitFor()
       },
     },
     {

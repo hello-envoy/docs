@@ -194,7 +194,7 @@ async function openNewProjectWizard(page) {
   await page.goto(appUrl('/dashboard'), { waitUntil: 'networkidle' })
   await page.evaluate(() => localStorage.removeItem('new-project-draft'))
   await page.reload({ waitUntil: 'networkidle' })
-  await page.getByRole('button', { name: '+ New project' }).click()
+  await page.getByRole('button', { name: 'New project', exact: true }).click()
   await page.getByRole('heading', { name: 'Essentials' }).waitFor()
   await page.getByPlaceholder('Enter project title').fill('Our Charleston Wedding')
   await page.getByPlaceholder('Describe your project...').fill(
@@ -358,7 +358,7 @@ async function main() {
         await context.clearCookies()
         await login(page, { email: 'alice@example.com', password: 'hashedpassword1' })
         await page.goto(appUrl('/dashboard'), { waitUntil: 'networkidle' })
-        await page.getByRole('heading', { name: /Jump back in/i }).waitFor()
+        await page.getByRole('heading', { name: /Today['’]s Brief/i }).waitFor()
       },
     },
     {

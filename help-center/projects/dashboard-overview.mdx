@@ -1,13 +1,13 @@
 ---
 title: "Dashboard overview"
 sidebarTitle: "Dashboard"
-description: "Use the Envoy dashboard to view recent projects, create new ones, and move around the app."
+description: "Use the Envoy Dashboard to read Today’s Brief, review projects, tasks, and emails, and create a new project."
 icon: "house"
 ---
 
 ## What you'll learn
 
-The **Dashboard** is your home base after signing in. It shows recent projects and gives you a way to create new ones.
+The **Dashboard** is your home base after signing in. When you have projects, it shows **Today’s Brief**, summaries of your projects, tasks, and emails, a **Next 12 months** timeline, and a way to create a new project.
 
 ## Getting there
 
@@ -19,12 +19,69 @@ Click **Dashboard** on the left, or go to [Dashboard](https://app.hello-envoy.co
 
 ### When you have projects
 
-- A greeting: **Jump back in, [name]**
-- **Recent projects** — Up to three of your most recent projects with quick links
-- A **+ New project** button to open the **New project** form
+The top of **Dashboard** shows:
 
-<img noZoom className="block dark:hidden" src="/images/projects/dashboard-populated.png" alt="Dashboard with recent projects" />
-<img noZoom className="hidden dark:block" src="/images/projects/dashboard-populated-dark.png" alt="Dashboard with recent projects" />
+- Today's date in capitals
+- A time-of-day greeting: **Good morning**, **Good afternoon**, or **Good evening**, and your name
+- How many projects are in flight. These are projects dated today or later.
+- A countdown when your soonest project is within 14 days
+
+Three summary buttons sit in the header: **Projects**, **Tasks**, and **Emails**. Each shows a count. Select one to open its panel at the top of the page. Use the back arrow, or press Escape, to return to **Today’s Brief**.
+
+Click **New project** to open the **New project** form.
+
+{/* SCREENSHOT PLACEHOLDER: recapture populated Dashboard light/dark screenshots (and optional panel shots) once PM #246 is live in Prod */}
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-populated.png" alt="Dashboard with Today’s Brief, Projects, Tasks, and Emails summaries, and the Next 12 months timeline" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-populated-dark.png" alt="Dashboard with Today’s Brief, Projects, Tasks, and Emails summaries, and the Next 12 months timeline" />
+
+### Today’s Brief
+
+**Today’s Brief** is a short summary of the day. It can cover:
+
+- Your soonest wedding, with the venue or city and a countdown
+- A drafted reply ready to review
+- A payment, deposit, or invoice draft
+- Tasks due today or overdue
+- Milestones that are behind
+
+A source line at the bottom says what Envoy read, such as **Envoy read N tasks, N emails, N projects this morning**.
+
+Select a link in the brief to open that email, task, or project's **Today** tab. Close it to return to **Dashboard**.
+
+### Projects
+
+Select **Projects** to see your project cards, soonest first. Each card shows the date and days remaining, the venue or city, tasks due, emails ready, and a milestone ring with completed and total milestones.
+
+Select a card to open that project's **Today** tab.
+
+Select **Show past** to include past projects. Select **Hide past** to hide them again. **New project** is on this panel too.
+
+### Tasks
+
+Select **Tasks** to see overdue and due-today tasks across all your projects.
+
+- Check the box to complete a task
+- Select the title or **Open task** to open it on **Dashboard**
+- Drag the grip to reorder tasks. Envoy saves that order in this browser.
+- Select **New task**, pick a project, then select **Continue** to open the new-task window
+
+### Emails
+
+Select **Emails** to see contact threads waiting on your reply across all your projects. Each card shows a status, such as **Drafting**, **Error**, **Draft ready**, or **Received**, plus **Email** and **Draft** summaries.
+
+Select **Edit & send** to open the reply editor on that project's **Today** tab. Close it to return to **Dashboard**.
+
+Select **New email**, pick a project, then select **Continue**. That project's **Inbox** opens with a blank new email.
+
+### Next 12 months
+
+**Next 12 months** is a timeline at the bottom of **Dashboard**. Scroll sideways to move through it. The timeline covers 6 months back to about 17 months ahead, with about 12 months visible at once.
+
+Each project with a date appears as a dot on that date. Projects that share a date, or sit close enough to overlap, share one counted dot. Hover over a dot, or tap it once on a phone, to see the project card. Select the card to open that project's **Today** tab.
+
+Select **Today** to return to the current view.
+
+Projects with no date, or a date more than 6 months past, do not appear on the timeline.
 
 ### When you have no projects
 
@@ -39,7 +96,7 @@ The left side is on every signed-in page. Collapse it with **Collapse sidebar**.
 
 | What you see | Purpose |
 |--------------|---------|
-| **Dashboard** | Home and recent projects |
+| **Dashboard** | Home, **Today’s Brief**, and summaries of your projects, tasks, and emails |
 | **Contact book** | Your directory of service providers |
 | **Weddings** | Every active wedding. Open one to work on it. |
 | **Ask Envoy** | Planning for the open wedding. It appears on a wedding only. |
