@@ -30,7 +30,7 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Captured from production** on the three-tab planner: the public homepage, registration, dashboard, project wizard, **Today**, **Ask Envoy**, **Project**, **Contacts** → **All**, **Inbox** drafts, attachments, **Account**, **Connected Email Accounts**, the account menu, and the phone tab row. Use a demo wedding. The script replaces names, email addresses, phone numbers, and street addresses before it writes a file.
 
-**Needs recapture for SCRUM-384.** `projects/dashboard-populated.png` and `projects/dashboard-populated-dark.png` still show the old **Jump back in** Dashboard. Recapture both, and optional **Projects**, **Tasks**, and **Emails** panel shots, after [PM #246](https://github.com/hello-envoy/envoy-project-management/pull/246) is live in Prod. The new Dashboard shows **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Use sample demo data only.
+**Captured for SCRUM-384, Dec 21, 2026.** `projects/dashboard-populated.png` and `projects/dashboard-populated-dark.png` were captured from Prod (https://app.hello-envoy.com) on Dec 21, 2026, after [PM #246](https://github.com/hello-envoy/envoy-project-management/pull/246) was deployed, using the seeded Prod demo weddings **Okafor Wedding**, **Columbia Wedding**, and **Sutton & Brooks Wedding**. They show **Today’s Brief**, the **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline.
 
 **Needs recapture for SCRUM-415.** `getting-started/project-wizard` and `projects/project-wizard` still show the old two-step **Essentials** form. Recapture both as the single-screen **New project** form after this reaches Prod. Use a sample project only. No real customer data.
 
@@ -76,7 +76,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | File | Dark | Page | Notes |
 |------|------|------|-------|
 | `dashboard-empty.png` | `dashboard-empty-dark.png` | `/dashboard` | No projects yet. Not recaptured. Not used on a page. |
-| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Recapture pending Prod deploy of PM #246. Dark capture includes the white Envoy logo. |
+| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Recaptured Dec 21, 2026 for SCRUM-384 with sample demo weddings. Dark capture includes the white Envoy logo. |
 | `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Deadline**, **People** optional, **Cancel**, **Create project**). Currently the old **Essentials** step. |
 | `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today** |
 | `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding |
