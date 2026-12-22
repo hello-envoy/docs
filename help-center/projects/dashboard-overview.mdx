@@ -53,6 +53,11 @@ Select **Projects** to see your project cards, soonest first. Each card shows th
 
 Select a card to open that project's **Today** tab.
 
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-projects-panel.png" alt="The Projects panel on Dashboard, with project cards showing the date, days remaining, location, tasks due, emails ready, and a milestone ring" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-projects-panel-dark.png" alt="The Projects panel on Dashboard, with project cards showing the date, days remaining, location, tasks due, emails ready, and a milestone ring" />
+</Frame>
+
 Select **Show past** to include past projects. Select **Hide past** to hide them again. **New project** is on this panel too.
 
 ### Tasks
@@ -64,6 +69,11 @@ Select **Tasks** to see overdue and due-today tasks across all your projects.
 - Drag the grip to reorder tasks. Envoy saves that order in this browser.
 - Select **New task**, pick a project, then select **Continue** to open the new-task window
 
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-tasks-panel.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and a note that nothing is due today" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-tasks-panel-dark.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and a note that nothing is due today" />
+</Frame>
+
 ### Emails
 
 Select **Emails** to see contact threads waiting on your reply across all your projects. Each card shows a status, such as **Drafting**, **Error**, **Draft ready**, or **Received**, plus **Email** and **Draft** summaries.
@@ -72,15 +82,74 @@ Select **Edit & send** to open the reply editor on that project's **Today** tab.
 
 Select **New email**, pick a project, then select **Continue**. That project's **Inbox** opens with a blank new email.
 
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-emails-panel.png" alt="The Emails panel on Dashboard, with contact threads marked Draft ready, each with Email and Draft summaries and an Edit & send button" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-emails-panel-dark.png" alt="The Emails panel on Dashboard, with contact threads marked Draft ready, each with Email and Draft summaries and an Edit & send button" />
+</Frame>
+
 ### Next 12 months
 
-**Next 12 months** is a timeline at the bottom of **Dashboard**. Scroll sideways to move through it. The timeline covers 6 months back to about 17 months ahead, with about 12 months visible at once.
+**Next 12 months** is a timeline at the bottom of **Dashboard**. Each project with a date appears as a dot on its date. The center of each dot tells you whether that project needs you soon, and the ring around it shows how far along its milestones are.
 
-Each project with a date appears as a dot on that date. Projects that share a date, or sit close enough to overlap, share one counted dot. Hover over a dot, or tap it once on a phone, to see the project card. Select the card to open that project's **Today** tab.
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-timeline.png" alt="Next 12 months timeline with the Today button, month labels, a dotted line up to today and a solid line after it, and three project dots with milestone rings" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-timeline-dark.png" alt="Next 12 months timeline with the Today button, month labels, a dotted line up to today and a solid line after it, and three project dots with milestone rings" />
+</Frame>
 
-Select **Today** to return to the current view.
+#### Move through the timeline
 
-Projects with no date, or a date more than 6 months past, do not appear on the timeline.
+The timeline covers 24 months, from 6 months back through 17 months ahead. About 12 months fit on screen at once, so scroll sideways to see the rest.
+
+When **Dashboard** opens, last month is the first month shown and the current month is second, so you can see a little of the recent past. Select **Today** to return to this view.
+
+The line is dotted up to today and solid after today. Past projects that are still inside the 24 months appear on the dotted part.
+
+#### Which projects appear
+
+A project appears on the timeline only if it has a date within the 24 months. A project does not appear if:
+
+- It has no date
+- Its date is before the 1st of the month 6 months back
+- Its date is after the end of the month 17 months ahead
+
+Projects on the same day, or close enough that their dots would overlap, share one dot. A grouped dot shows a small count of how many projects it holds.
+
+#### Milestone progress ring
+
+Milestone progress shows as an indigo ring, not a bar:
+
+- **Around each timeline dot**, a small ring fills as that project's milestones are marked done.
+- **On each project card**, a larger ring shows the same progress, with the count written as completed and total, such as **2/5 milestones**.
+
+The ring is empty when no milestones are done and full when all of them are done. On a grouped dot, the ring shows the average progress of the projects in that group.
+
+#### Dot colors
+
+The center of each dot uses a color to show what needs your attention:
+
+| Dot center | What it means |
+|------------|---------------|
+| **Red** | The project needs you: it has tasks that are overdue or due today, or emails waiting on your reply. Red takes priority over the other colors. |
+| **Black** (light mode) or **white** (dark mode) | The project's date is within the next 14 days, from today through two weeks from now. |
+| **Indigo** | Everything else, including past projects that are still inside the timeline. |
+
+A grouped dot shows the most urgent color of the projects it holds: red first, then black or white, then indigo.
+
+#### Open a project from the timeline
+
+- **On a computer**, hover over a dot to preview its project card. The card shows the project name, its date and countdown, the venue, how many tasks are due and emails are ready, the milestone ring, and **Open**. Click the dot to open that project's **Today** tab.
+- **On a phone or touch screen**, tap a dot once to open its project card. Tap again to open the project.
+- **On a grouped dot**, click or tap to open a list of cards for every project in the group. Select a card to open that project.
+
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-hover-card.png" alt="A project card preview above a dot on the Next 12 months timeline, showing the project name, date, countdown, location, tasks due, emails ready, and milestone ring" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-hover-card-dark.png" alt="A project card preview above a dot on the Next 12 months timeline, showing the project name, date, countdown, location, tasks due, emails ready, and milestone ring" />
+</Frame>
+
+<Frame>
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-grouped-dot.png" alt="A grouped dot marked 2 on the Next 12 months timeline, with a list of 2 projects above it, each with its date, location, and milestone ring" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-grouped-dot-dark.png" alt="A grouped dot marked 2 on the Next 12 months timeline, with a list of 2 projects above it, each with its date, location, and milestone ring" />
+</Frame>
 
 ### When you have no projects
 

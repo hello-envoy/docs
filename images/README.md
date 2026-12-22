@@ -85,6 +85,13 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 |------|------|------|-------|
 | `dashboard-empty.png` | `dashboard-empty-dark.png` | `/dashboard` | No projects yet. Not recaptured. Not used on a page. |
 | `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Recaptured Dec 21, 2026 for SCRUM-384 with sample demo weddings. Dark capture includes the white Envoy logo. |
+| `dashboard-timeline.png` | `dashboard-timeline-dark.png` | `/dashboard` | Close-up of the **Next 12 months** timeline. Captured Dec 21, 2026 for SCRUM-384. |
+| `dashboard-hover-card.png` | `dashboard-hover-card-dark.png` | `/dashboard` | Project card preview above a timeline dot. Captured from Dev, Dec 21, 2026, cropped to the timeline strip. |
+| `dashboard-grouped-dot.png` | `dashboard-grouped-dot-dark.png` | `/dashboard` | Grouped dot marked **2** with its list of projects. Captured from Dev, Dec 21, 2026, cropped. |
+| `dashboard-projects-panel.png` | `dashboard-projects-panel-dark.png` | `/dashboard` | **Projects** panel with project cards and milestone rings. Captured from Dev, Dec 21, 2026. Sample data includes QA test projects. |
+| `dashboard-tasks-panel.png` | `dashboard-tasks-panel-dark.png` | `/dashboard` | **Tasks** panel, empty state (**Nothing is due today across your projects.**). Captured from Dev, Dec 21, 2026. |
+| `dashboard-emails-panel.png` | `dashboard-emails-panel-dark.png` | `/dashboard` | **Emails** panel with **Draft ready** threads and **Edit & send**. Captured from Dev, Dec 21, 2026. |
+| `new-project-modal.png` | `new-project-modal-dark.png` | `/dashboard` | **New project** form with **Project End Date** and **Import mail**, cropped to the dialog. Captured from Dev, Dec 21, 2026. |
 | `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Project End Date**, **People** optional, **Cancel**, **Create project**). Recaptured Dec 21, 2026 for SCRUM-443: the date field reads **Project End Date**. |
 | `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today**. Recapture pending for SCRUM-443 / PM #249 once live in Prod: desktop tab labels stay visible, and the left rail shows the date first, with the attention count aligned. |
 | `project-chat.png` | `project-chat-dark.png` | `/projects/:uuid` | **Ask Envoy** open on a wedding. Recapture pending for SCRUM-443 / PM #249 once live in Prod: desktop tab labels stay visible, and the left rail shows the date first. |
@@ -116,6 +123,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | File | Dark | Page | Notes |
 |------|------|------|-------|
 | `new-message.png` | `new-message-dark.png` | `/projects/:uuid` **Inbox** | A blank **New Thread** in the composer, with **To**/**Cc** and the **+** (**New thread**) button. Recaptured Dec 19, 2026 for SCRUM-440. |
+| `import-writing-style.png` | `import-writing-style-dark.png` | `/projects/:uuid` **Inbox** | **Add threads** window with **Train Envoy’s writing style** and **Add to**. Captured from Dev, Dec 21, 2026, cropped to the dialog. The dark capture shows the switch off. |
 | `attach-files.png` | `attach-files-dark.png` | `/projects/:uuid` **Inbox** | A file attached on that draft |
 
 ## account/
@@ -124,7 +132,7 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 |------|------|------|-------|
 | `account-settings.png` | `account-settings-dark.png` | `/account` | **Account** opened from **Settings** |
 | `account-menu.png` | `account-menu-dark.png` | planner shell | **Settings**, **Help Center**, **Give Feedback**, and **Logout** |
-| `email-connections.png` | `email-connections-dark.png` | `/account#email-accounts` | **Connected Email Accounts** |
+| `email-connections.png` | `email-connections-dark.png` | `/account#email-accounts` | **Connected Email Accounts**, with Gmail marked **Primary** and **Active**. Recaptured from Dev, Dec 21, 2026; the left menu shows **PROJECTS**. |
 | `data-privacy.png` | `data-privacy-dark.png` | `/account` | Data & Privacy section (cropped) |
 | `default-location.png` | `default-location-dark.png` | `/account` | Default project location section (cropped) |
 | `project-defaults.png` | `project-defaults-dark.png` | `/account` | **Project Defaults** card with **Add all contacts to new projects** and **Label project mail in your inbox** (cropped). Added for SCRUM-378; recaptured Dec 19, 2026 for SCRUM-440. |
