@@ -80,3 +80,9 @@ footer a[href*="mintlify.com"],
 footer .flex.items-center.justify-between:has(a[href*="mintlify.com"]) {
   display: none !important;
 }
+
+/* Budget chart icons (Sankey, Donut) are black SVGs; invert them in dark mode. */
+html.dark img[src*="/images/icons/budget-"],
+html.dark img[data-path^="images/icons/budget-"] {
+  filter: invert(1);
+}

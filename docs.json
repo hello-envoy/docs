@@ -50,9 +50,14 @@
             "pages": [
               "help-center/get-started/what-is-envoy",
               "help-center/get-started/how-envoy-works",
-              "help-center/get-started/find-contacts-before-signing-up",
               "help-center/get-started/create-your-account",
-              "help-center/get-started/complete-your-first-project"
+              "help-center/get-started/complete-your-first-project",
+              "help-center/get-started/connect-your-email",
+              "help-center/get-started/find-contacts-before-signing-up",
+              "help-center/get-started/send-your-first-outreach",
+              "help-center/get-started/review-replies-and-sort-email",
+              "help-center/get-started/plan-tasks-milestones-and-budget",
+              "help-center/get-started/start-your-day-on-dashboard"
             ]
           },
           {
