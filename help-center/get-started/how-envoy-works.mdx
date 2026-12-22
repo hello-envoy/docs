@@ -1,22 +1,14 @@
 ---
 title: "How Envoy works"
 sidebarTitle: "How It Works"
-description: "See how to run projects with Envoy in seven steps, from creating a project and connecting email to outreach, replies, tasks, budget, and Dashboard."
+description: "See how to run projects with Envoy in eight steps, from creating a project and connecting email to outreach, replies, tasks, budget, and Dashboard."
 icon: "route"
 ---
 
-Running a project with Envoy follows seven steps. You set up each project, connect your email, add service providers, reach out, handle replies, and keep the plan and budget on track. Then you start each day from **Dashboard** and repeat the middle steps for every project.
+Running a project with Envoy follows eight steps. You set up each project, connect your email, add service providers, reach out, handle replies, and keep the plan and budget on track. Then you start each day from **Dashboard** and repeat the middle steps for every project.
 
-```mermaid
-flowchart TD
-  A["1. Create a project"] --> B["2. Connect your email"]
-  B --> C["3. Find and add service providers"]
-  C --> D["4. Reach out"]
-  D --> E["5. Review replies and sort email"]
-  E --> F["6. Track tasks, milestones, and budget"]
-  F --> G["7. Run your day from Dashboard"]
-  G -- "Next project, or more providers" --> C
-```
+<img noZoom className="block dark:hidden" src="/images/getting-started/how-envoy-works-flow.svg" alt="The eight steps of running a project with Envoy, from Create a project and Connect your email through Find and add service providers, Reach out, Review replies and sort email, Track tasks and milestones, and Track the budget, to Run your day from Dashboard, with a dashed arrow back to Find and add service providers for the next project or more providers" />
+<img noZoom className="hidden dark:block" src="/images/getting-started/how-envoy-works-flow-dark.svg" alt="The eight steps of running a project with Envoy, from Create a project and Connect your email through Find and add service providers, Reach out, Review replies and sort email, Track tasks and milestones, and Track the budget, to Run your day from Dashboard, with a dashed arrow back to Find and add service providers for the next project or more providers" />
 
 <Steps>
   <Step title="[Create a project](/help-center/get-started/complete-your-first-project)">
@@ -38,7 +30,7 @@ flowchart TD
     <img noZoom className="hidden dark:block" src="/images/account/email-connections-dark.png" alt="Connected Email Accounts in Settings, with a connected Gmail account marked Primary and Active" />
   </Step>
   <Step title="[Find and add service providers](/help-center/get-started/find-contacts-before-signing-up)">
-    Add the service providers you need as contacts. Search with **Find Vendors**, pull saved contacts from your **Contact book**, import from email or a CSV file, or add one manually. You can also search on the homepage before you sign up.
+    Add the service providers you need as contacts. Ask **Ask Envoy** to find service providers for your project, then name the ones you want it to add. You can also import contacts from email or a CSV file, pull saved contacts from your **Contact book**, search with **Find Vendors**, or add one manually.
 
     Every provider on the project is listed in one place, ready for outreach.
 
@@ -66,13 +58,24 @@ flowchart TD
     <img noZoom className="block dark:hidden" src="/images/outreach/global-inbox.png" alt="Inbox in the left menu, with a Maybe card suggesting a project and an Already added to card to confirm" />
     <img noZoom className="hidden dark:block" src="/images/outreach/global-inbox-dark.png" alt="Inbox in the left menu, with a Maybe card suggesting a project and an Already added to card to confirm" />
   </Step>
-  <Step title="[Track tasks, milestones, and budget](/help-center/get-started/plan-tasks-milestones-and-budget)">
-    Under **Project**, plan tasks and milestones on **This week** and **Timeline**, and follow spending on **Budget** with the <Icon src="/images/icons/budget-sankey.svg" size={20} /> **Sankey** and <Icon src="/images/icons/budget-donut.svg" size={20} /> **Donut** charts.
+  <Step title="[Track tasks and milestones](/help-center/get-started/plan-tasks-milestones-and-budget)">
+    Under **Project**, plan tasks and milestones on **This week** and **Timeline**. **Timeline** shows each milestone as a bar across the calendar, so you can see what's coming up.
 
-    You know what's due, what's done, and where the money is going.
+    You know what's due, what's done, and what comes next.
 
-    <img noZoom className="block dark:hidden" src="/images/projects/tasks-week.png" alt="This week under Project, with tasks listed by day and the Timeline and Budget views beside it" />
-    <img noZoom className="hidden dark:block" src="/images/projects/tasks-week-dark.png" alt="This week under Project, with tasks listed by day and the Timeline and Budget views beside it" />
+    <img noZoom className="block dark:hidden" src="/images/projects/tasks-timeline.png" alt="Timeline under Project, with milestone bars across the calendar, tasks with no milestone, and the Today line" />
+    <img noZoom className="hidden dark:block" src="/images/projects/tasks-timeline-dark.png" alt="Timeline under Project, with milestone bars across the calendar, tasks with no milestone, and the Today line" />
+  </Step>
+  <Step title="[Track the budget](/help-center/get-started/plan-tasks-milestones-and-budget)">
+    Under **Project**, open **Budget** to see **Budgeted**, **Spent**, **Planned**, and **Remaining**. Switch between the <Icon src="/images/icons/budget-sankey.svg" size={20} /> **Sankey** and <Icon src="/images/icons/budget-donut.svg" size={20} /> **Donut** charts to see where the money goes.
+
+    You know where the money is going, and which budget categories are over.
+
+    <img noZoom className="block dark:hidden" src="/images/projects/budget-summary.png" alt="Budget with Budgeted, Spent, Planned, and Remaining, and a Sankey graph showing where the money goes" />
+    <img noZoom className="hidden dark:block" src="/images/projects/budget-summary-dark.png" alt="Budget with Budgeted, Spent, Planned, and Remaining, and a Sankey graph showing where the money goes" />
+
+    <img noZoom className="block dark:hidden" src="/images/projects/budget-donut.png" alt="Donut chart with $30,000 Budgeted and the spent, planned, and remaining amounts for each budget category" />
+    <img noZoom className="hidden dark:block" src="/images/projects/budget-donut-dark.png" alt="Donut chart with $30,000 Budgeted and the spent, planned, and remaining amounts for each budget category" />
   </Step>
   <Step title="[Run your day from Dashboard](/help-center/get-started/start-your-day-on-dashboard)">
     **Dashboard** opens with **Today’s Brief**, a short summary of what needs you. The **Projects**, **Tasks**, and **Emails** panels show every project at a glance, and the **Next 12 months** timeline shows each project on its date with a milestone ring.
