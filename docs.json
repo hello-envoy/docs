@@ -148,12 +148,6 @@
               "help-center/troubleshooting/inbox-reauthorization",
               "help-center/troubleshooting/draft-session-expired"
             ]
-          },
-          {
-            "group": "For Pros",
-            "pages": [
-              "help-center/pros/join-as-a-pro"
-            ]
           }
         ]
       },
@@ -231,6 +225,10 @@
     }
   },
   "redirects": [
+    {
+      "source": "/help-center/pros/join-as-a-pro",
+      "destination": "/help-center/get-started/create-your-account"
+    },
     {
       "source": "/help-center/projects/project-overview-tab",
       "destination": "/help-center/projects/today"
