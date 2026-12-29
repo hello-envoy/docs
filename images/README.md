@@ -132,10 +132,10 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 |------|------|------|-------|
 | `account-settings.png` | `account-settings-dark.png` | `/account` | **Account** opened from **Settings** |
 | `account-menu.png` | `account-menu-dark.png` | planner shell | **Settings**, **Help Center**, **Give Feedback**, and **Logout** |
-| `email-connections.png` | `email-connections-dark.png` | `/account#email-accounts` | **Connected Email Accounts**, with Gmail marked **Primary** and **Active**. Recaptured from Dev, Dec 21, 2026; the left menu shows **PROJECTS**. Recapture pending for SCRUM-451 / PM #253 to show **Label project mail in your inbox** under the connected inbox. |
+| `email-connections.png` | `email-connections-dark.png` | `/account#email-accounts` | **Connected Email Accounts**, with Gmail marked **Primary** and **Active**. Recaptured from Prod Dec 29, 2026 for SCRUM-451 / PM #253: shows **Label project mail in your inbox** under the connected inbox. Inbox email replaced with name@example.com. |
 | `data-privacy.png` | `data-privacy-dark.png` | `/account` | Data & Privacy section (cropped) |
 | `default-location.png` | `default-location-dark.png` | `/account` | Default project location section (cropped) |
-| `project-defaults.png` | `project-defaults-dark.png` | `/account` | **Project Defaults** card with **Add all contacts to new projects** and **Label project mail in your inbox** (cropped). Added for SCRUM-378; recaptured Dec 19, 2026 for SCRUM-440. Recapture pending for SCRUM-451 / PM #253: the card now shows only **Add all contacts to new projects**. |
+| `project-defaults.png` | `project-defaults-dark.png` | `/account` | **Project Defaults** card with **Add all contacts to new projects** (cropped). Added for SCRUM-378; recaptured Dec 19, 2026 for SCRUM-440. Recaptured from Prod Dec 29, 2026 for SCRUM-451 / PM #253: the card now shows only **Add all contacts to new projects**. |
 | `vendor-pending.png` | `vendor-pending-dark.png` | `/vendor/pending` | Pro pending approval. Not recaptured. |
 
 ## Legacy placeholders
