@@ -23,7 +23,7 @@ The top of **Dashboard** shows:
 
 - Today's date in capitals
 - A time-of-day greeting: **Good morning**, **Good afternoon**, or **Good evening**, and your name
-- How many projects are in flight. These are projects dated today or later.
+- How many projects are in flight. This counts every active project, including ones with no date or a past date. Archived projects aren't counted.
 - A countdown when your soonest project is within 14 days
 
 Three summary buttons sit in the header: **Projects**, **Tasks**, and **Emails**. Each shows a count. Select one to open its panel at the top of the page. Use the back arrow, or press Escape, to return to **Today’s Brief**.
@@ -45,7 +45,7 @@ Click **New project** to open the **New project** form.
 
 A source line at the bottom says what Envoy read. It ends with **this morning**, **this afternoon**, or **this evening**, matching the time of day. For example: **Envoy read N tasks, N emails, N projects this morning**.
 
-An email link opens the reply editor on that project's **Today** tab. A task link opens the task. A milestone link opens that project's **Timeline**. Close it to return to **Dashboard**.
+An email link opens the **Edit & send** window over **Dashboard**, and a task link opens the task over **Dashboard**. Close either one to stay on **Dashboard**. A milestone link opens that project's **Timeline**.
 
 ### Projects
 
@@ -58,7 +58,7 @@ Select a card to open that project's **Today** tab.
 <img noZoom className="hidden dark:block" src="/images/projects/dashboard-projects-panel-dark.png" alt="The Projects panel on Dashboard, with project cards showing the date, days remaining, location, tasks due, emails ready, and a milestone ring" />
 </Frame>
 
-Select **Show past** to include past projects. Select **Hide past** to hide them again. **New project** is on this panel too.
+Select **Show archived** to include past projects. Select **Hide archived** to hide them again. **New project** is on this panel too.
 
 ### Tasks
 
@@ -70,17 +70,15 @@ Select **Tasks** to see overdue and due-today tasks across all your projects.
 - Select **New task**, pick a project, then select **Continue** to open the new-task window
 
 <Frame>
-<img noZoom className="block dark:hidden" src="/images/projects/dashboard-tasks-panel.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and a note that nothing is due today" />
-<img noZoom className="hidden dark:block" src="/images/projects/dashboard-tasks-panel-dark.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and a note that nothing is due today" />
+<img noZoom className="block dark:hidden" src="/images/projects/dashboard-tasks-panel.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and tasks that are overdue or due today" />
+<img noZoom className="hidden dark:block" src="/images/projects/dashboard-tasks-panel-dark.png" alt="The Tasks panel on Dashboard, with the back arrow, New task, and tasks that are overdue or due today" />
 </Frame>
 
 ### Emails
 
 Select **Emails** to see contact threads waiting on your reply across all your projects. Each card shows a status, such as **Drafting**, **Error**, **Draft ready**, or **Received**, plus **Email** and **Draft** summaries.
 
-Select **Edit & send** to open the reply editor on that project's **Today** tab. Close it to return to **Dashboard**.
-
-Select **New email**, pick a project, then select **Continue**. That project's **Inbox** opens with a blank new email.
+Select **Edit & send** to open the reply editor over **Dashboard**. Close it, or send the email, to stay on **Dashboard**.
 
 <Frame>
 <img noZoom className="block dark:hidden" src="/images/projects/dashboard-emails-panel.png" alt="The Emails panel on Dashboard, with contact threads marked Draft ready, each with Email and Draft summaries and an Edit & send button" />

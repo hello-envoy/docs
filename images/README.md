@@ -30,6 +30,8 @@ node scripts/capture-screenshots.mjs --base-url https://app.hello-envoy.com --ma
 
 **Captured from production** on the three-tab planner: the public homepage, registration, dashboard, project wizard, **Today**, **Ask Envoy**, **Project**, **Contacts** → **All**, **Inbox** drafts, attachments, **Account**, **Connected Email Accounts**, the account menu, and the phone tab row. Use a demo wedding. The script replaces names, email addresses, phone numbers, and street addresses before it writes a file.
 
+**Captured for SCRUM-452, Dec 29, 2026.** All 9 light and dark pairs were captured from Prod (https://app.hello-envoy.com) on Dec 29, 2026, using temporary demo data. The account name was replaced with Alex, and the account avatar and profile photo were replaced with a plain **DU** initials circle. Files: `projects/dashboard-populated`, `projects/dashboard-projects-panel`, `projects/dashboard-emails-panel`, `projects/dashboard-tasks-panel`, `projects/project-contacts-toolbar`, `contacts/contact-edit`, `outreach/attach-files`, `outreach/waiting-contacts-tab`, `contacts/contact-book-filter`.
+
 **Captured for SCRUM-384, Dec 21, 2026.** `projects/dashboard-populated.png` and `projects/dashboard-populated-dark.png` were captured from Prod (https://app.hello-envoy.com) on Dec 21, 2026, after [PM #246](https://github.com/hello-envoy/envoy-project-management/pull/246) was deployed, using the seeded Prod demo weddings **Okafor Wedding**, **Columbia Wedding**, and **Sutton & Brooks Wedding**. They show **Today’s Brief**, the **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline.
 
 **Needs recapture for SCRUM-415.** `getting-started/project-wizard` still shows the old two-step **Essentials** form. Recapture it as the single-screen **New project** form after this reaches Prod. Use a sample project only. No real customer data.
@@ -84,13 +86,13 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | File | Dark | Page | Notes |
 |------|------|------|-------|
 | `dashboard-empty.png` | `dashboard-empty-dark.png` | `/dashboard` | No projects yet. Not recaptured. Not used on a page. |
-| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Recaptured Dec 21, 2026 for SCRUM-384 with sample demo weddings. Dark capture includes the white Envoy logo. |
+| `dashboard-populated.png` | `dashboard-populated-dark.png` | `/dashboard` | **Today’s Brief**, **Projects** / **Tasks** / **Emails** summaries, and the **Next 12 months** timeline. Dark capture includes the white Envoy logo. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
 | `dashboard-timeline.png` | `dashboard-timeline-dark.png` | `/dashboard` | Close-up of the **Next 12 months** timeline. Captured Dec 21, 2026 for SCRUM-384. |
 | `dashboard-hover-card.png` | `dashboard-hover-card-dark.png` | `/dashboard` | Project card preview above a timeline dot. Captured from Dev, Dec 21, 2026, cropped to the timeline strip. |
 | `dashboard-grouped-dot.png` | `dashboard-grouped-dot-dark.png` | `/dashboard` | Grouped dot marked **2** with its list of projects. Captured from Dev, Dec 21, 2026, cropped. |
-| `dashboard-projects-panel.png` | `dashboard-projects-panel-dark.png` | `/dashboard` | **Projects** panel with project cards and milestone rings. Captured from Dev, Dec 21, 2026. Sample data includes QA test projects. |
-| `dashboard-tasks-panel.png` | `dashboard-tasks-panel-dark.png` | `/dashboard` | **Tasks** panel, empty state (**Nothing is due today across your projects.**). Captured from Dev, Dec 21, 2026. |
-| `dashboard-emails-panel.png` | `dashboard-emails-panel-dark.png` | `/dashboard` | **Emails** panel with **Draft ready** threads and **Edit & send**. Captured from Dev, Dec 21, 2026. |
+| `dashboard-projects-panel.png` | `dashboard-projects-panel-dark.png` | `/dashboard` | **Projects** panel with project cards, milestone rings, and **Show archived**. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
+| `dashboard-tasks-panel.png` | `dashboard-tasks-panel-dark.png` | `/dashboard` | **Tasks** panel with overdue and due-today tasks. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
+| `dashboard-emails-panel.png` | `dashboard-emails-panel-dark.png` | `/dashboard` | **Emails** panel with **Draft ready** threads and **Edit & send**. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
 | `new-project-modal.png` | `new-project-modal-dark.png` | `/dashboard` | **New project** form with **Project End Date** and **Import mail**, cropped to the dialog. Captured from Dev, Dec 21, 2026. |
 | `project-wizard.png` | `project-wizard-dark.png` | `/dashboard` | Recapture: full single-screen **New project** form from Dashboard (**Title**, **Description**, **Location**, **Project End Date**, **People** optional, **Cancel**, **Create project**). Recaptured Dec 21, 2026 for SCRUM-443: the date field reads **Project End Date**. |
 | `project-overview.png` | `project-overview-dark.png` | `/projects/:uuid` | **Today**. Recapture pending for SCRUM-443 / PM #249 once live in Prod: desktop tab labels stay visible, and the left rail shows the date first, with the attention count aligned. |
@@ -110,13 +112,13 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 | `mobile-ask-envoy.png` | `mobile-ask-envoy-dark.png` | `/projects/:uuid` | **Ask Envoy** filling a phone screen |
 | `mobile-tabs.png` | `mobile-tabs-dark.png` | `/projects/:uuid` | Phone row after **Contacts**: **Inbox**, **Compare**, and **All**, with **Today** and **Project** beside them |
 | `contacts-page.png` | `contacts-page-dark.png` | `/contacts` | **Contact book** with the list, **Search contacts**, the sort and filter button, **Add**, and the selected contact's card. Recaptured for SCRUM-378 with sample demo contacts. The list count and the search text are blanked so the shot does not show a filtered count. Cropped to the page content. |
-| `contacts/contact-book-filter.png` | `contacts/contact-book-filter-dark.png` | `/contacts` and **All** | The sort and filter menu next to **Search contacts**: **Sort by** and **Vendor type**, with **Reset** and **Done**. The list count and search text are blanked. Added for SCRUM-378. Sample demo contacts only. |
-| `contacts/contact-edit.png` | `contacts/contact-edit-dark.png` | `/contacts` and **All** | A contact's card in edit mode: **Name**, **Email**, **Vendor type**, **Phone**, **Website**, address, **Cancel**, and **Save changes**. Added for SCRUM-378. Sample demo contacts only. |
+| `contacts/contact-book-filter.png` | `contacts/contact-book-filter-dark.png` | `/contacts` and **All** | The sort and filter menu next to **Search contacts**: **Sort by** and **Contact type**, with **Reset** and **Done**. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
+| `contacts/contact-edit.png` | `contacts/contact-edit-dark.png` | `/contacts` and **All** | A contact’s card in edit mode: **Name**, **Email**, **Contact type**, **Phone**, **Website**, address, **Cancel**, and **Save changes**. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
 | `contacts/contact-projects-timeline.png` | `contacts/contact-projects-timeline-dark.png` | `/contacts` and **All** | A contact card's **Projects** timeline. Added for SCRUM-378. Sample demo contacts only. |
 | `contacts/add-from-contact-book.png` | `contacts/add-from-contact-book-dark.png` | `/contacts` and **All** | The **Add from contact book** window with two contacts checked and **Add to project (2)**. The search text is blanked. Added for SCRUM-378. Sample demo contacts only. |
 | `import-contacts-upload.png` | `import-contacts-upload-dark.png` | `/contacts` and **All** | Crop of the **Import contacts** window before a file is chosen, with the CSV template intro text. Recaptured for SCRUM-378; refreshed Dec 19, 2026 for SCRUM-445. |
 | `import-contacts-review.png` | `import-contacts-review-dark.png` | same panel | Review step after a `.csv` file. **Found 2 contacts in** the file, each row with a **Vendor type**, then **Import 2 contacts to project**. Recaptured for SCRUM-378 with sample demo rows. |
-| `project-contacts-toolbar.png` | `project-contacts-toolbar-dark.png` | `/projects/:uuid` **All** | Crop of the **Add** menu open on **All**, listing **From contact book**, **Find Vendors**, **Import from email**, **Import**, and **Add manually**. Recaptured for SCRUM-378. |
+| `project-contacts-toolbar.png` | `project-contacts-toolbar-dark.png` | `/projects/:uuid` **All** | Crop of the sort and filter menu open on **All**: **Sort by** and **Contact type**, with **Reset** and **Done**. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
 
 ## outreach/
 
@@ -124,7 +126,8 @@ Dark captures set the app to **Dark** via `prefers-color-scheme` and `localStora
 |------|------|------|-------|
 | `new-message.png` | `new-message-dark.png` | `/projects/:uuid` **Inbox** | A blank **New Thread** in the composer, with **To**/**Cc** and the **+** (**New thread**) button. Recaptured Dec 19, 2026 for SCRUM-440. |
 | `import-writing-style.png` | `import-writing-style-dark.png` | `/projects/:uuid` **Inbox** | **Add threads** window with **Train Envoy’s writing style** and **Add to**. Captured from Dev, Dec 21, 2026, cropped to the dialog. The dark capture shows the switch off. |
-| `attach-files.png` | `attach-files-dark.png` | `/projects/:uuid` **Inbox** | A file attached on that draft |
+| `attach-files.png` | `attach-files-dark.png` | `/projects/:uuid` **Inbox** | **Edit & send** window with a reply and the paperclip (**Attach files**) button. The capture shows no attached file. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
+| `waiting-contacts-tab.png` | `waiting-contacts-tab-dark.png` | `/projects/:uuid` **Inbox** | **Contacts** tab with a waiting count, and **Inbox** with waiting conversations and the funnel-shaped **Filter inbox** button. Recaptured from Prod Dec 29, 2026 for SCRUM-452 using temporary demo data. |
 
 ## account/
 
